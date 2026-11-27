@@ -28,12 +28,12 @@
     <link rel="canonical" href="https://cliniciq.com.au/">
 
     <!-- Preload Critical Resources (minimal for fast LCP) -->
-    <link rel="preload" href="styles.css?v=3.6" as="style">
+    <link rel="preload" href="styles.css?v=3.7" as="style">
     <link rel="preload" href="photos/cliniciq-logo.webp" as="image" type="image/webp">
-    <link rel="preload" href="hero-video-loader.js?v=4" as="script">
+    <link rel="preload" href="hero-video-loader.js?v=5" as="script">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css?v=3.6">
+    <link rel="stylesheet" href="styles.css?v=3.7">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="photos/hero/top.png">
@@ -356,27 +356,8 @@
     <!-- Hero + "How We Help" cover stack (hero pins, How We Help scrolls over it) -->
     <div class="hero-cover-stack">
     <section class="hero" id="home">
-        <!-- Video Background -->
+        <!-- Static Background (gear-loop video removed — laggy on Android) -->
         <div class="hero-video-background" aria-hidden="true">
-            <video
-                class="hero-video"
-                poster="photos/hero/hero-bg-desktop-poster.webp"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="auto"
-                width="1920"
-                height="1080"
-                webkit-playsinline
-                x5-playsinline
-                x5-video-player-type="h5"
-                x5-video-player-fullscreen="false">
-                <!-- WebM for modern browsers (smaller file size) -->
-                <source src="photos/hero/hero-bg-desktop.webm" type="video/webm">
-                <!-- MP4 fallback for Safari and older browsers -->
-                <source src="photos/hero/hero-bg-desktop.mp4" type="video/mp4">
-            </video>
             <!-- Video Overlay for readability -->
             <div class="hero-video-overlay"></div>
         </div>
@@ -1171,9 +1152,9 @@
     </div>
 
     <!-- Hero Video Optimizer -->
-    <script src="hero-video-loader.js?v=4"></script>
+    <script src="hero-video-loader.js?v=5"></script>
     <!-- Main Application Script -->
-        <script src="js/home-page.js"></script>
+        <script src="js/home-page.js?v=2"></script>
     <script type="module" src="script.js?v=2.4"></script>
     <script src="enhancements.js?v=2" defer></script>
 

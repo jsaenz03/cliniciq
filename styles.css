@@ -863,29 +863,8 @@ textarea {
   z-index: 1;
   overflow: hidden;
   pointer-events: none;
-  /* Subtle gradient background while video loads */
-  background: linear-gradient(135deg, #f0f4f8 0%, #e5ebef 50%, #d0dae1 100%);
-}
-
-/* Hero Video Element */
-.hero-video {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  will-change: transform;
-}
-
-.hero-video-loading.active {
-  opacity: 0.6;
-}
-
-@keyframes video-spinner {
-  to {
-    transform: rotate(360deg);
-  }
+  /* Static poster background — gear-loop video removed sitewide (laggy on Android) */
+  background: url('photos/hero/hero-bg-desktop-poster.webp') center / cover no-repeat;
 }
 
 /* Video Overlay for Text Readability - Committed approach */
@@ -899,26 +878,11 @@ textarea {
   z-index: 3;
 }
 
-/* Reduced Motion: Disable video animation */
+/* Reduced Motion: side showcase video only — hero background is now static */
 @media (prefers-reduced-motion: reduce) {
-  .hero-video,
   .hero-side-video {
     display: none;
   }
-
-  .hero-video-background {
-    background: linear-gradient(135deg, #f0f4f8 0%, #e5ebef 50%, #d0dae1 100%);
-  }
-}
-
-/* Static fallback (Android / save-data / reduced motion via JS gate):
-   hide the gear-loop video, show the frozen poster frame instead */
-.hero-video-static .hero-video {
-  display: none;
-}
-
-.hero-video-background.hero-video-static {
-  background: url('photos/hero/hero-bg-desktop-poster.webp') center / cover no-repeat;
 }
 
 /* Improve rendering performance with GPU acceleration */
@@ -1199,11 +1163,6 @@ textarea {
 }
 
 @media (max-width: 1024px) {
-  /* Optional: Disable video on tablets for performance (can be removed if video is optimized) */
-  .hero-video {
-    opacity: 0.7; /* Dim video slightly on tablets */
-  }
-
   .hero {
     padding-top: 140px; /* Increased spacing from header on tablets */
     padding-bottom: var(--space-xl); /* 3rem bottom spacing for tablets */
@@ -1298,16 +1257,6 @@ textarea {
     overflow: visible; /* ponytail: cover-stack is disabled on mobile, so the base overflow:hidden (left over from the sticky pin) isn't needed and glitches flex/aspect-ratio sizing on real phones; bg video is clipped by .hero-video-background itself */
     padding-top: 130px;
     padding-bottom: 80px; /* Allow scroll to bottom before next section */
-  }
-
-  /* Hero video visible on mobile - removed display:none for mobile visibility */
-  .hero-video {
-    display: block;  /* Video now visible on mobile */
-    opacity: 1;  /* Match desktop so the ambient video is perceptible on phones (readability handled by .hero-video-overlay) */
-  }
-
-  .hero-video-background {
-    background: linear-gradient(135deg, #f0f4f8 0%, #e5ebef 50%, #d0dae1 100%);
   }
 
   /* Center hero text on mobile */
@@ -7829,13 +7778,8 @@ Only the FIRST following section gets the opaque base + elevation shadow. */
   }
 
   /* Disable hero video on reduced motion */
-  .hero-video,
   .hero-side-video {
     display: none;
-  }
-
-  .hero-video-background {
-    background: linear-gradient(135deg, #f0f4f8 0%, #e5ebef 50%, #d0dae1 100%);
   }
 }
 
