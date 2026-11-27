@@ -911,6 +911,16 @@ textarea {
   }
 }
 
+/* Static fallback (Android / save-data / reduced motion via JS gate):
+   hide the gear-loop video, show the frozen poster frame instead */
+.hero-video-static .hero-video {
+  display: none;
+}
+
+.hero-video-background.hero-video-static {
+  background: url('photos/hero/hero-bg-desktop-poster.webp') center / cover no-repeat;
+}
+
 /* Improve rendering performance with GPU acceleration */
 .hero-video-background {
   transform: translateZ(0);

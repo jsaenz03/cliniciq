@@ -26,6 +26,26 @@ class HeroVideoLoader {
   }
 
   setupBackgroundVideo(video) {
+    // shortcut: the gear-loop background video lags on Android/non-Apple devices —
+    // serve the static poster there; upgrade path: a lighter re-rendered loop.
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const saveData = navigator.connection && navigator.connection.saveData;
+    const isAndroid = /Android/i.test(navigator.userAgent);
+    if (reducedMotion || saveData || isAndroid) {
+      const bg = video.closest('.hero-video-background');
+      if (bg) {
+        bg.classList.add('hero-video-static');
+        video.removeAttribute('poster');
+      }
+      video.pause();
+      video.removeAttribute('autoplay');
+      video.removeAttribute('preload');
+      // Strip sources so the browser aborts any in-flight download/decode
+      video.querySelectorAll('source').forEach(source => source.removeAttribute('src'));
+      video.load();
+      return;
+    }
+
     // Ensure video is properly configured for mobile autoplay
     video.setAttribute('muted', 'muted');
     video.muted = true;
