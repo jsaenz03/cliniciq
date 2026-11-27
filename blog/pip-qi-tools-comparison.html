@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Cookie consent & Google Analytics (opt-out) -->
+    <script src="../cookie-consent.js?v=1"></script>
+    <title>PIP QI data tools compared: extraction tools and Cubiko</title>
+    <meta name="description" content="The four PIP QI extraction tools in national use, the JSON path from Bp Premier, what Cubiko includes — and where an independent KPI board fits.">
+
+    <!-- Self-hosted Ubuntu Fonts - Preload all weights to prevent FOUT -->
+    <link rel="preload" href="../fonts/Ubuntu-Light.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/Ubuntu-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/Ubuntu-Medium.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/Ubuntu-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="../fonts/fonts.css?v=1">
+
+    <!-- Canonical Tag -->
+    <link rel="canonical" href="https://cliniciq.com.au/blog/pip-qi-tools-comparison.html">
+
+    <!-- Preload Critical CSS -->
+    <link rel="preload" href="../styles.css?v=3.1" as="style">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styles.css?v=3.1">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../photos/hero/top.png">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="PIP QI Data Tools Compared: Extraction Tools, Cubiko and Your Benchmarking Options">
+    <meta property="og:description" content="The four PIP QI extraction tools in national use, the JSON path from Bp Premier, what Cubiko includes — and where an independent KPI board fits.">
+    <meta property="og:image" content="https://cliniciq.com.au/assets/photos/blog/Excel.webp">
+    <meta property="og:url" content="https://cliniciq.com.au/blog/pip-qi-tools-comparison.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="ClinicIQ Solutions">
+    <meta property="og:locale" content="en_AU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PIP QI Data Tools Compared: Extraction Tools, Cubiko and Your Benchmarking Options">
+    <meta name="twitter:description" content="The four PIP QI extraction tools in national use, the JSON path from Bp Premier, what Cubiko includes — and where an independent KPI board fits.">
+    <meta name="twitter:image" content="https://cliniciq.com.au/assets/photos/blog/Excel.webp">
+
+        <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ClinicIQ Solutions",
+  "url": "https://cliniciq.com.au/",
+  "logo": "https://cliniciq.com.au/photos/cliniciq-logo.webp"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cliniciq.com.au/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://cliniciq.com.au/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "PIP QI Data Tools Compared: Extraction Tools, Cubiko and Your Benchmarking Options",
+      "item": "https://cliniciq.com.au/blog/pip-qi-tools-comparison.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "PIP QI Data Tools Compared: Extraction Tools, Cubiko and Your Benchmarking Options",
+  "url": "https://cliniciq.com.au/blog/pip-qi-tools-comparison.html",
+  "description": "The four PIP QI extraction tools in national use, the JSON path from Bp Premier, what Cubiko includes — and where an independent KPI board fits.",
+  "image": "https://cliniciq.com.au/assets/photos/blog/Excel.webp",
+  "author": {
+    "@type": "Person",
+    "name": "John Saenz",
+    "jobTitle": "Registered Nurse & Founder",
+    "url": "https://cliniciq.com.au/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ClinicIQ Solutions",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://cliniciq.com.au/photos/cliniciq-logo.webp"
+    }
+  },
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cliniciq.com.au/blog/pip-qi-tools-comparison.html"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What tools do practices use for PIP QI data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A PHN-deployed extraction tool (PATCAT, Primary Sense, POLAR or PAT) or a JSON file from the practice's own clinical software for the submission — plus optional reporting and tracking layers such as Cubiko or an independent KPI board."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which PIP QI extraction tool does my practice use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whichever your PHN has deployed — four are in national use (PATCAT, Primary Sense, POLAR, PAT) and some PHNs run two; 93.2% of practices submitted via an extraction tool in July 2025 (AIHW)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we submit PIP QI data without a third-party extraction tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — Bp Premier's Reporting Tool and MedicalDirector's MD Insights can generate the PIP QI JSON file your PHN needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Cubiko a PIP QI data extraction tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — it is a paid reporting and optimisation platform (Insights A$166/month) that works alongside your clinical software; the PHN's extraction tool or JSON pathway still does the quarterly submission."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a Cubiko alternative for practice benchmarking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For industry benchmarking, Touchstone is the established option; for practice-owned KPI tracking with no clinical-system connection, independent boards like PipQBoard (guest demo, no signup) cover a different job."
+      }
+    }
+  ]
+}
+    </script>
+
+    <style>
+        .skip-link { position: absolute; top: -40px; left: 0; background: #2C4A3C; color: white; padding: 8px; text-decoration: none; z-index: 100; }
+        .skip-link:focus { top: 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" class="logo-link" aria-label="ClinicIQ Solutions">
+                    <img src="../photos/cliniciq-logo.webp"
+                         alt="ClinicIQ Solutions"
+                         class="logo-image"
+                         width="1600"
+                         height="900"
+                         loading="eager">
+                </a>
+            </div>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link" role="button" aria-haspopup="true">Services</a>
+                    <div class="dropdown-menu mega-dropdown">
+                        <div class="dropdown-grid">
+                            <a href="../automations.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Automations</strong>
+                                    <small>Workflow automation</small>
+                                </div>
+                            </a>
+                            <a href="../calculators.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="8" y1="14" x2="8" y2="14"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Calculators</strong>
+                                    <small>Business tools</small>
+                                </div>
+                            </a>
+                            <a href="../downloads.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Downloads</strong>
+                                    <small>Free resources</small>
+                                </div>
+                            </a>
+                            <a href="../websites.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Websites</strong>
+                                    <small>Web design</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="../about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <a href="../contact.html#contact" class="btn btn-primary nav-cta">Get Started</a>
+        </div>
+    </nav>
+
+        <main id="main-content">
+    <!-- Article Header -->
+    <header class="article-header">
+        <div class="container">
+            <div class="article-meta">
+                <span class="article-date">26 November 2026</span>
+                <span class="article-category">Data &amp; Analytics</span>
+            </div>
+            <h1 class="article-title">PIP QI Data Tools Compared: Extraction Tools, Cubiko and Your Benchmarking Options</h1>
+
+            <!-- Author Byline -->
+            <div class="author-byline" style="display: flex; align-items: center; gap: 1rem; margin: 1.5rem 0; padding: 1rem; background: var(--background-light); border-radius: var(--radius-md);">
+                <div class="author-avatar">
+                    <img src="../photos/cliniciq-logo.webp" alt="John Saenz" width="50" height="50" style="border-radius: 50%; object-fit: cover;">
+                </div>
+                <div class="author-info">
+                    <p style="margin: 0; font-weight: 600;">
+                        By <a href="../about.html" style="color: var(--primary-blue);">John Saenz</a>
+                    </p>
+                    <p style="margin: 0; font-size: 0.875rem; color: var(--text-muted);">Registered Nurse &amp; Founder, ClinicIQ Solutions</p>
+                </div>
+            </div>
+            <p class="article-excerpt">The four extraction tools in national use, the JSON path from Bp Premier, what Cubiko actually includes — and where an independent KPI board fits.</p>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <article class="article-content">
+        <div class="container">
+            <div class="article-body">
+
+                <p class="lead">The PIP QI quarter that opened on Sunday 1 November closes for submissions on 15 January — so this is the fortnight practice managers go looking for "the tool". The short answer: there isn't one PIP QI tool. The quarterly submission runs on the data extraction tool your PHN uses (or a JSON file your clinical software generates itself), while the reporting and benchmarking layers on top — Cubiko, PHN reports, or an independent KPI board like our PipQBoard — are optional add-ons that do different jobs. Here is what each layer actually is, what the options cost where that is published, and how to choose.</p>
+
+                <h2>What tools do practices use for PIP QI data?</h2>
+
+                <p>Three layers, and most practices run a combination:</p>
+
+                <ol>
+
+                    <li><strong>The submission layer.</strong> The de-identified PIP Eligible Data Set gets to your PHN one of two ways: an extraction tool installed in the practice, or a JSON file your clinical information system produces (AIHW). One qualifying submission inside the quarter is all the incentive requires.</li>
+
+                    <li><strong>The analysis layer.</strong> Reports from the extraction tool itself, feedback reports from your PHN, or a paid platform like Cubiko that sits alongside your clinical software and turns the same underlying data into dashboards.</li>
+
+                    <li><strong>The tracking layer.</strong> Whatever the practice uses to watch its own numbers month to month and record what it changed — a spreadsheet, or a purpose-built KPI board.</li>
+
+                </ol>
+
+                <p>The layer most practices never see is governed from above: the PIP Eligible Data Set is de-identified and aggregated, and its use is set by a national data governance framework rather than by any vendor. Worth knowing when a tool asks for more access than the quarterly extract needs.</p>
+
+                <h2>Which PIP QI data extraction tool does my practice use?</h2>
+
+                <p>Whichever one your PHN has deployed — this is not a practice choice. Four extraction tools are in national use: PATCAT, Primary Sense, POLAR and PAT, and some PHNs run two concurrently (AIHW, 2024–25 update). In the July 2025 submission period, 93.2% of participating practices (5,689) submitted through an extraction tool and 415 practices (6.8%) generated a JSON file instead. Because the tool is a PHN decision, the practical move is a two-line email to your PHN asking what they support and what they need installed before the window closes on 15 January — not a procurement exercise.</p>
+
+                <h2>Can we submit PIP QI data without a third-party extraction tool?</h2>
+
+                <p>Yes, if your clinical software can generate the JSON itself. Best Practice and MedicalDirector together account for about 97% of clinical systems in PIP QI practices (72.1% and 24.8%, AIHW), and both vendors' reporting tools can produce the PIP QI JSON: the Bp Premier Reporting Tool extracts the data and saves the report as a JSON file for submission (Best Practice Software knowledge base), and MD Insights does the same for MedicalDirector (AIHW). For a Bp Premier practice, that means the quarterly submission needs no additional vendor at all — just a user with the Reports permission and the practice's PIP QI Practice ID. What you give up is the extraction tool's own dashboards between quarters.</p>
+
+                <h2>Is Cubiko a PIP QI data extraction tool?</h2>
+
+                <p>No — Cubiko describes itself as a practice reporting and optimisation platform, and it works alongside your clinical software rather than replacing the PHN's submission pathway. Per its own site (accessed 2 November 2026): the main Insights product is A$166 per month and lists more than 1,000 reporting metrics, quality improvement dashboards, Touchstone industry benchmarking against opted-in practices, and "Care Prompts within Best Practice" — patient service opportunities surfaced at the point of care. Calculate (A$35 per month) handles service-fee runs, QuickCheck is a paid add-on for Medicare eligibility checks, and Multisite reporting is quoted per group. Cubiko states it is trusted by more than 2,500 practices. Since mid-2025, practices running both Cubiko and the Lyrebird AI scribe have had Care Prompts flow into Best Practice, where Lyrebird reads them and suggests matching consult templates (Lyrebird Health, 26 June 2025). None of this changes what your practice owes the PHN each quarter — the extraction tool or JSON still does that job.</p>
+
+                <h2>Is there a Cubiko alternative for practice benchmarking?</h2>
+
+                <p>Depends which job you're hiring for. For industry benchmarking — comparing your billings and CDM mix against hundreds of opted-in practices — Cubiko's Touchstone is the established option, and its Touchstone dataset is even used in the RACGP's own Health of the Nation report. There is no need to swap it out for that job.</p>
+
+                <p>The alternatives question gets interesting on a different job: benchmarking you own. Some practices want to compare their sites or track their KPIs without connecting another vendor to the clinical record at all — no extraction, no integration, no data leaving in any direction. That is the gap our KPI board, PipQBoard, is built for, and it is a genuinely different shape of tool: independent (no PHN, PMS vendor or scribe vendor behind it), and it runs on the aggregated monthly numbers you already collect rather than on anything pulled from your clinical system. If Touchstone answers "how do we compare to the industry?", this answers "how do our own sites compare to each other, and did last quarter's changes do anything?"</p>
+
+                <h2>Where PipQBoard fits</h2>
+
+                <p>Ours, described as design. <a href="../pipqi.html">PipQBoard</a> turns monthly practice metrics into side-by-side trends — see how your practice really tracks, and how it compares. No patient data is ever entered: the dashboard runs on aggregated practice metrics only, with guardrails that warn before anything identifiable goes in, handled in line with the Australian Privacy Principles. You can open the <a href="https://pipqi.jsaenz.au">guest demo</a> right now with sample data — no signup — and see three clinics charted side by side, month by month, with a printable KPI report. If it's useful, a free account lets you bring your own numbers (two clinics and five KPIs on the free tier) and keep an action tracker, so when the January extract lands you can read it against what you actually changed in November.</p>
+
+                <p>Your submission pathway stays exactly as your PHN set it, and so does your PHN relationship — PipQBoard plays no role in the quarterly extract. And keep your own QI records as you go: PHNs have been telling practices they no longer retain PDSAs and QI worksheets, so the record you keep is the record you have.</p>
+
+                <p>Try the guest mode at <a href="https://pipqi.jsaenz.au">pipqi.jsaenz.au</a> — no signup needed.</p>
+
+                <h2>Frequently asked questions</h2>
+
+                <h3 style="margin-bottom:0.5rem;">What tools do practices use for PIP QI data?</h3>
+
+                <p>A PHN-deployed extraction tool (PATCAT, Primary Sense, POLAR or PAT) or a JSON file from the practice's own clinical software for the submission — plus optional reporting and tracking layers such as Cubiko or an independent KPI board.</p>
+
+                <h3 style="margin-bottom:0.5rem;">Which PIP QI extraction tool does my practice use?</h3>
+
+                <p>Whichever your PHN has deployed — four are in national use (PATCAT, Primary Sense, POLAR, PAT) and some PHNs run two; 93.2% of practices submitted via an extraction tool in July 2025 (AIHW).</p>
+
+                <h3 style="margin-bottom:0.5rem;">Can we submit PIP QI data without a third-party extraction tool?</h3>
+
+                <p>Yes — Bp Premier's Reporting Tool and MedicalDirector's MD Insights can generate the PIP QI JSON file your PHN needs.</p>
+
+                <h3 style="margin-bottom:0.5rem;">Is Cubiko a PIP QI data extraction tool?</h3>
+
+                <p>No — it is a paid reporting and optimisation platform (Insights A$166/month) that works alongside your clinical software; the PHN's extraction tool or JSON pathway still does the quarterly submission.</p>
+
+                <h3 style="margin-bottom:0.5rem;">Is there a Cubiko alternative for practice benchmarking?</h3>
+
+                <p>For industry benchmarking, Touchstone is the established option; for practice-owned KPI tracking with no clinical-system connection, independent boards like PipQBoard (guest demo, no signup) cover a different job.</p>
+
+                <p style="font-size:0.85rem;color:var(--text-muted);margin-top:2rem;"><em>This page is general information about PIP QI data tools, not program, financial or accreditation advice. Submission requirements are administered locally by your PHN; product features and prices above are as published by each vendor and verified 26 November 2026, and can change.</em></p>
+
+                </div><!-- /.article-body -->
+
+                <div class="article-tags">
+                    <p style="font-weight:600;">Tags: <span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">PIP QI</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">data extraction</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">Cubiko</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">PipQBoard</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">benchmarking</span></p>
+                </div>
+                <p class="post-sources" style="margin-top: var(--space-lg); font-size: 0.9rem; color: var(--text-muted);">Sources: AIHW, "Practice Incentives Program Quality Improvement Measures: annual data update 2024–25", technical notes: PIP Eligible Data Set; Best Practice Software knowledge base, "Bp Premier Reporting Tool: PIP QI Reporting"; Cubiko, cubiko.com.au homepage, /features/ and /pricing/; Lyrebird Health blog, "Cubiko and Lyrebird Health partner to improve proactive care and deliver smarter consults"; Carried from verified content 27/10/2026 (not re-derived): PIP QI reference quarter 1 Nov 2026 – 31 Jan 2027, submission due 15 Jan 2027 (health.gov.au; ThePHN reminder 25/09/2026; NQ PHN); one qualifying submission per quarter; submission method varies by PHN; PHNs moving away from requesting/retaining QI activity documentation (ThePHN, 25/09/2026; PipQBoard live site + guest demo (pipqi.jsaenz.au, verified in a real browser session 2/11/2026). Researched and written by ClinicIQ Solutions &mdash; see our <a href="../sources-methodology.html">Sources &amp; Methodology</a>.</p>
+        </div>
+    </article>
+</main>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <h2>Related Articles</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">23 Oct 26</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="pip-qi-data-checklist.html">The PIP QI Data Checklist: What to Clean Up Before the Next Quarterly Submission</a>
+                        </h3>
+                        <p class="blog-excerpt">A monthly data checklist for PIP QI in Australian general practice: close smoking status, BP and diabetes gaps before the next quarterly PHN submission.</p>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">26 Nov 26</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="pip-qi-quarterly-submission.html">PIP QI Quarterly Submissions: Dates, Requirements and Getting Value from Your Data</a>
+                        </h3>
+                        <p class="blog-excerpt">The four submission windows, the two requirements and the 10 measures — plus how to turn the quarterly extract into improvement.</p>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">15 Jan 25</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="understanding-swpe-guide.html">Understanding SWPE: A Guide for Australian GPs</a>
+                        </h3>
+                        <p class="blog-excerpt">Learn how Standardised Whole Patient Equivalent affects your practice funding.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>ClinicIQ Solutions</h3>
+                    <p>AI tools, calculators and overlays for Australian GP practices.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="../blog.html">Blog</a></li>
+                            <li><a href="../faq.html">FAQ</a></li>
+                            <li><a href="../security.html">Security &amp; Trust</a></li>
+                            <li><a href="../glossary.html">Glossary</a></li>
+                            <li><a href="../downloads.html">Downloads</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Product Suite</h4>
+                        <ul>
+                            <li><a href="../nursepod.html">NursEpod</a></li>
+                            <li><a href="../ciqventory.html">cIQventory</a></li>
+                            <li><a href="../pipqi.html">PipQBoard</a></li>
+                            <li><a href="../docsert.html">Docsert AI</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="../about.html">Our Story</a></li>
+                            <li><a href="../automations.html">Product Suite</a></li>
+                            <li><a href="../automations.html">All Services</a></li>
+                            <li><a href="../contact.html#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="../index.html#newsletter">Stay Connected</a></li>
+                            <li><a href="../contact.html#contact">Contact</a></li>
+                            <li><a href="../booking.html">Consultation</a></li>
+                            <li><a href="../contact.html#contact">Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ClinicIQ Solutions (ABN 55 882 511 758). All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="../privacy-policy.html">Privacy Policy</a>
+                    <a href="../terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 4L3 11L4.5 12.5L10 7L15.5 12.5L17 11L10 4Z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Chat Bot -->
+    <div class="chat-widget" id="chat-widget">
+        <div class="chat-toggle" id="chat-toggle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M20 2H4C2.9 2 2 2.9 2 4V16C2 17.1 2.9 18 4 18H8L12 22L16 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="currentColor"/>
+                <circle cx="8" cy="10" r="1.5" fill="#F5F1E6"/>
+                <circle cx="12" cy="10" r="1.5" fill="#F5F1E6"/>
+                <circle cx="16" cy="10" r="1.5" fill="#F5F1E6"/>
+            </svg>
+        </div>
+
+        <div class="chat-container" id="chat-container">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <h4>ClinicIQ Assistant</h4>
+                    <span class="chat-status">Online</span>
+                </div>
+                <div class="chat-header-actions">
+                    <button class="chat-end-conversation" id="chat-end-conversation" title="End Conversation" style="display: none;">
+                        End
+                    </button>
+                    <button class="chat-close" id="chat-close" title="Minimize chat">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                            <path d="M3 9H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- User Identification Form (shown when no user identification exists) -->
+                <div class="chat-identification-form" id="chat-identification-form" style="display: none;">
+                    <div class="identification-form-content">
+                        <h4>Let's Get Started</h4>
+                            <p style="font-size: 0.72rem; opacity: 0.75; margin: 0 0 0.75rem;">Please don&rsquo;t enter patient-identifiable details &mdash; describe your workflows generally.</p>
+
+                        <form id="chat-identification-form-element" class="identification-form" novalidate>
+                            <div class="form-group">
+                                <input type="text" id="chat-user-name" name="name" class="form-input" required
+                                       aria-required="true" placeholder=" " autocomplete="name">
+                                <label for="chat-user-name" class="form-label">Your Name *</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="chat-user-email" name="email" class="form-input" required
+                                       aria-required="true" placeholder=" " autocomplete="email">
+                                <label for="chat-user-email" class="form-label">Email Address *</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="tel" id="chat-user-phone" name="phone" class="form-input"
+                                       placeholder=" " autocomplete="tel">
+                                <label for="chat-user-phone" class="form-label">Phone Number (optional)</label>
+                            </div>
+
+                            <button type="submit" id="chat-start-button" class="start-chat-button">
+                                <span class="button-text">Start Chat</span>
+                                <span class="button-loading" style="display: none;">Starting Chat...</span>
+                            </button>
+
+                            <div class="chat-form-error" id="chat-form-error" role="alert" aria-live="polite" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Welcome Message (shown when user identification exists) -->
+                <div class="chat-message bot-message" id="welcome-message" style="display: none;">
+                    <div class="message-content">
+                        <p>Welcome to ClinicIQ Solutions! 👋</p>
+                        <p>Happy to help with our tools for your practice — NursEpod, Docsert AI, the calculators — or booking a consultation. What would you like to know?</p>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+
+                <!-- Conversation Ended Message (shown when conversation ends) -->
+                <div class="chat-message bot-message" id="conversation-ended-message" style="display: none;">
+                    <div class="message-content">
+                        <p>Thank you for chatting with us! 🎉</p>
+                        <p>Your conversation has been ended. If you need further assistance, feel free to start a new conversation.</p>
+                        <button class="btn btn-primary start-new-chat-btn" id="start-new-chat-btn" style="margin-top: 1rem;">
+                            Start New Conversation
+                        </button>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+            </div>
+
+            <div class="chat-input-container" style="display: none;">
+                <form class="chat-form" id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Type your message..." autocomplete="off" aria-label="Chat message">
+                    <button type="submit" class="chat-send" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Social Media Sidebar -->
+    <aside class="social-sidebar" aria-label="Social media links">
+        <a href="https://www.facebook.com/cliniciq.au" class="social-button facebook" aria-label="Follow us on Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+        </a>
+        <a href="https://www.instagram.com/accutechnurse/" class="social-button instagram" aria-label="Follow us on Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+        </a>
+        <a href="https://wa.me/61452540385" class="social-button whatsapp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 002.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/john-saenz-39113751" class="social-button linkedin" aria-label="Follow us on LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+        </a>
+    </aside>
+
+    <script type="module" src="../script.js?v=2.2"></script>
+</body>
+</html>

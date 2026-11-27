@@ -38,6 +38,9 @@ ClinicIQ automation clients have reported saving time on documentation and admin
 
 ## Blog
 
+- [6th Edition Readiness: What's Confirmed, What Isn't](https://cliniciq.com.au/blog/6th-edition-readiness.html): The 6th edition is published, but surveys still run on the 5th. What's confirmed, what isn't, and how to prepare without guessing at a date.
+- [PIP QI Quarterly Submissions: Dates, Requirements and Getting Value from Your Data](https://cliniciq.com.au/blog/pip-qi-quarterly-submission.html): The PIP QI quarter runs 1 Nov 2026 – 31 Jan 2027; submissions close 15 Jan. The dates, two requirements, 10 measures and how to act on the data.
+- [PIP QI Data Tools Compared: Extraction Tools, Cubiko and Your Benchmarking Options](https://cliniciq.com.au/blog/pip-qi-tools-comparison.html): The four PIP QI extraction tools in national use, the JSON path from Bp Premier, what Cubiko includes — and where an independent KPI board fits.
 - [AI in Healthcare: Guide for Australian GP Practices](https://cliniciq.com.au/blog/ai-healthcare-guide-gp-practices.html): A practical guide to AI in Australian GP practices: documentation, care plans, patient communication, diagnostics support, and how to implement it step by step.
 - [MBS Items for Practice Nurses: GPCCMP & 10997](https://cliniciq.com.au/blog/cdm-mbs-items-practice-nurses.html): Which Medicare items can practice nurses claim in 2026? GPCCMP (item 965), plan reviews (967) and nurse item 10997 explained with billing examples.
 - [The Clinic Task Run-Sheet for GP Practice Teams](https://cliniciq.com.au/blog/clinic-task-run-sheet-gp-practice.html): A daily task run-sheet for Australian GP practice teams: the morning huddle, recurring daily checks, delegation and close-out.
