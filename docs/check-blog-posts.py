@@ -23,6 +23,8 @@ POST_DATES = {
     "pip-qi-data-checklist.html": "2026-10-23",
     "clinical-photo-consent-workflow.html": "2026-10-23",
     "medicare-healthy-kids-check-gp-practice.html": "2026-11-18",
+    "pipqboard-cubiko-comparison.html": "2026-12-06",
+    "privacy-act-adm-transparency.html": "2026-12-06",
 }
 NEW_POSTS = set(POST_DATES)
 FORBIDDEN_HOSTS = re.compile(r"nursepod(?!3)\.jsaenz\.au|docuwhisper\.jsaenz\.au")

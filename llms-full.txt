@@ -92,6 +92,8 @@ Templates, checklists and reference resources intended to support practices prep
 
 ## Blog
 
+- [PipQBoard vs Cubiko: Practice KPI Tracking Compared](https://cliniciq.com.au/blog/pipqboard-cubiko-comparison.html): Cubiko vs PipQBoard for Australian GP practices: what each tool actually is, what each costs where that is published, and how to choose ahead of the 15 January PIP QI deadline.
+- [Automated Decision-Making Transparency: What Your GP Clinic Needs Before 10 December 2026](https://cliniciq.com.au/blog/privacy-act-adm-transparency.html): From 10 December 2026, APP 1.7–1.9 requires GP practices to disclose automated decision-making in their privacy policies. What to disclose and how to comply.
 - [6th Edition Readiness: What's Confirmed, What Isn't](https://cliniciq.com.au/blog/6th-edition-readiness.html): The 6th edition is published, but surveys still run on the 5th. What's confirmed, what isn't, and how to prepare without guessing at a date.
 - [PIP QI Quarterly Submissions: Dates, Requirements and Getting Value from Your Data](https://cliniciq.com.au/blog/pip-qi-quarterly-submission.html): The PIP QI quarter runs 1 Nov 2026 – 31 Jan 2027; submissions close 15 Jan. The dates, two requirements, 10 measures and how to act on the data.
 - [PIP QI Data Tools Compared: Extraction Tools, Cubiko and Your Benchmarking Options](https://cliniciq.com.au/blog/pip-qi-tools-comparison.html): The four PIP QI extraction tools in national use, the JSON path from Bp Premier, what Cubiko includes — and where an independent KPI board fits.
