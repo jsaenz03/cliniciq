@@ -1106,7 +1106,7 @@ textarea {
 .hero-subtitle {
   font-size: 1.125rem; /* Increased from 1rem - Better readability */
   color: #1a202c;
-  margin-bottom: var(--space-2xl);
+  margin-bottom: var(--space-lg); /* tightened from space-2xl so the trust badges stay above the fold alongside the app-availability row */
   line-height: 1.6;
   max-width: 500px;
 }
@@ -5980,7 +5980,7 @@ textarea {
   .hero-trust {
     position: relative;
     bottom: auto;
-    margin-top: var(--space-2xl); /* Spacing before trust badges */
+    margin-top: var(--space-lg); /* tightened from space-2xl so the trust badges stay above the fold alongside the app-availability row */
     padding: var(--space-lg) 0; /* More padding around trust badges */
   }
 }
@@ -8582,6 +8582,124 @@ Only the FIRST following section gets the opaque base + elevation shadow. */
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-md);
+}
+
+/* ===== OFFICIAL STORE BADGES ===== */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.store-badges a {
+  display: inline-flex;
+  transition: transform 0.2s var(--ease-decelerated);
+}
+
+.store-badges a:hover,
+.store-badges a:focus-visible {
+  transform: translateY(-2px);
+}
+
+.store-badges img {
+  display: block;
+}
+
+.camog-store-actions + .store-badges,
+.camog-store-actions + .store-platform-chips {
+  margin-top: var(--space-md);
+}
+
+/* Stacked variant for table cells (text chips or badges) */
+.store-badges-stacked {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.store-badges-stacked a {
+  gap: 0.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--primary-navy);
+  white-space: nowrap;
+}
+
+.store-badges-stacked a:hover,
+.store-badges-stacked a:focus-visible {
+  color: var(--primary-green);
+  transform: none;
+}
+
+/* Platform chips (Camog install options, mirrors camog.jsaenz.au hero-platforms) */
+.store-platform-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.6rem;
+  margin-top: var(--space-md);
+}
+
+.store-platform-chips a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.store-platform-chips a:hover,
+.store-platform-chips a:focus-visible {
+  color: var(--primary-navy);
+}
+
+.store-platform-chips svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+/* Hero app-availability line — plain text (Apple forbids standalone logo marks; see App Store Marketing Guidelines) */
+.hero-stores {
+  margin-top: var(--space-sm);
+  animation: fadeInUp 0.7s var(--ease-decelerated) 0.8s forwards;
+  opacity: 0;
+}
+
+.hero-stores-label {
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-dark, #8a6d2f);
+}
+
+/* Centered badge rows on dark CTA panels */
+.store-badges-center {
+  justify-content: center;
+  margin-top: var(--space-lg);
+}
+
+.store-chips-center {
+  justify-content: center;
+  margin-top: var(--space-lg);
+}
+
+.portfolio-cta .store-platform-chips a {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.portfolio-cta .store-platform-chips a:hover,
+.portfolio-cta .store-platform-chips a:focus-visible {
+  color: #FFFFFF;
+}
+
+@media (max-width: 480px) {
+  .store-platform-chips {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 
 .camog-store-media {
