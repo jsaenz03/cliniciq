@@ -28,12 +28,12 @@
     <link rel="canonical" href="https://cliniciq.com.au/">
 
     <!-- Preload Critical Resources (minimal for fast LCP) -->
-    <link rel="preload" href="styles.css?v=3.8" as="style">
+    <link rel="preload" href="styles.css?v=4.0" as="style">
     <link rel="preload" href="photos/cliniciq-logo.webp" as="image" type="image/webp">
     <link rel="preload" href="hero-video-loader.js?v=5" as="script">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css?v=3.8">
+    <link rel="stylesheet" href="styles.css?v=4.0">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="photos/hero/top.png">
@@ -436,193 +436,66 @@
         - Frameblock      : video assembly & editing
       ============================================================
     -->
-    <!-- Problem → Solution Section -->
-    <section class="problem-solution" id="problem-solution">
+    <!-- Path Router: outcome-led entry points (replaces the problem→solution blocks) -->
+    <section class="path-section" id="paths">
         <div class="container">
-            <div class="ps-header animate-on-scroll">
-                <h2 class="ps-title">How We Help</h2>
-                <p class="ps-subtitle">AI overlays that slot into your practice's existing systems — start with the work that eats your shift</p>
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Choose your path</h2>
+                <p class="section-subtitle">Three goals, three step-by-step roadmaps — each one walks your practice to the outcome, with the free tools and apps that get you there</p>
             </div>
 
-            <div class="ps-grid">
-                <!-- Block 1: Care Plans (Video Left) -->
-                <article class="ps-block ps-block-left animate-on-scroll">
-                    <div class="ps-media">
-                        <div class="ps-animation-placeholder">
-                            <div class="ps-animation-content">
-                                <picture>
-                                    <source srcset="assets/photos/problem-solution/careplan.webp" type="image/webp">
-                                    <img src="assets/photos/problem-solution/careplan.webp"
-                                         alt="Document structuring with Docsert AI: turn lengthy care-plan documentation into a quick structured draft using smart templates"
-                                         class="ps-scene-image"
-                                     width="1376"
-                                     height="768">
-                                </picture>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="ps-content-wrapper">
-                        <div class="ps-problem-tag">The Problem</div>
-                        <h3 class="ps-heading">Care Plans Take 30 Minutes</h3>
-                        <p class="ps-description">Done properly, a care plan eats about 30 minutes of your day. Even then, details get missed and the documentation piles up — time that should go to the patient in front of you.</p>
-                        <div class="ps-solution-box">
-                            <span class="ps-solution-tag">ClinicIQ Solution</span>
-                            <strong>Document Structuring (Docsert AI)</strong>
-                            <p>Smart templates using Best Practice data. Docsert AI sorts and structures your documents — including care-plan documents — in seconds, ready for you to review and copy across.</p>
-                            <p class="ps-impact"><strong>Impact:</strong> Turn a lengthy documentation task into a quick draft, so you can act on care-plan opportunities while the patient is in the practice. Actual time savings depend on your data, templates and workflow.</p>
-                        </div>
-                    </div>
+            <div class="path-grid">
+                <!-- Path 1: Accreditation -->
+                <article class="path-card animate-on-scroll">
+                    <span class="path-card-tag">Accreditation</span>
+                    <h3>Get accreditation-ready</h3>
+                    <p class="path-card-desc">A five-step roadmap from &ldquo;where do we even start?&rdquo; to survey-ready, aligned to the RACGP Standards (6th edition).</p>
+                    <ul class="path-card-steps">
+                        <li><span class="step-no">1</span>Self-assess with the free checklist</li>
+                        <li><span class="step-no">2</span>Close the policy gaps</li>
+                        <li><span class="step-no">3</span>Lock in cold chain &amp; stock</li>
+                        <li><span class="step-no">4</span>Inventory your AI tools</li>
+                        <li><span class="step-no">5</span>Keep the evidence flowing</li>
+                    </ul>
+                    <p class="path-card-outcome">Starts free — checklist plus 25 policy templates</p>
+                    <a href="accreditation.html" class="btn btn-primary">See the roadmap</a>
                 </article>
 
-                <!-- Block 2: PIP QI Scores (Video Right) -->
-                <article class="ps-block ps-block-right animate-on-scroll">
-                    <div class="ps-content-wrapper">
-                        <div class="ps-problem-tag">The Problem</div>
-                        <h3 class="ps-heading">Poor PIP QI Scores</h3>
-                        <p class="ps-description">Allergies not recorded. Hypertensive patients with no BP records. Diabetics with no HbA1c. You're asked to lift the numbers, but "check everyone" sends you chasing the 97% of patients who won't move the needle.</p>
-                        <div class="ps-solution-box">
-                            <span class="ps-solution-tag">ClinicIQ Solution</span>
-                            <strong>Targeted PIP QI Improvement</strong>
-                            <p>Data-driven targeting using PENCS and analytics. Focus on the 3% of patients affecting your scores instead of spreadsheets across 97%.</p>
-                            <p class="ps-impact"><strong>Impact:</strong> Program changes for PIP QI have been publicly discussed. We can help you focus on the patients most likely to affect your scores; any revenue impact depends on the program rules and your own practice data.</p>
-                        </div>
-                    </div>
-                    <div class="ps-media">
-                        <div class="ps-animation-placeholder">
-                            <div class="ps-animation-content">
-                                <picture>
-                                    <source srcset="assets/photos/problem-solution/pipqi.webp" type="image/webp">
-                                    <img src="assets/photos/problem-solution/pipqi.webp"
-                                         alt="PIP QI Improvement: Data-driven targeting focusing on the 3% of patients that affect your scores"
-                                         class="ps-scene-image"
-                                         width="1376"
-                                         height="768">
-                                </picture>
-                            </div>
-                        </div>
-                    </div>
+                <!-- Path 2: Organised clinic -->
+                <article class="path-card animate-on-scroll">
+                    <span class="path-card-tag">Operations</span>
+                    <h3>Run an organised clinic</h3>
+                    <p class="path-card-desc">The shift, run on a system instead of memory — routines, stock, cold chain and photos, in five steps.</p>
+                    <ul class="path-card-steps">
+                        <li><span class="step-no">1</span>Put routines on a run-sheet</li>
+                        <li><span class="step-no">2</span>Take stock in minutes</li>
+                        <li><span class="step-no">3</span>Put the fridge on watch</li>
+                        <li><span class="step-no">4</span>Consent &amp; file clinical photos</li>
+                        <li><span class="step-no">5</span>Review the numbers</li>
+                    </ul>
+                    <p class="path-card-outcome">Free to start on every app</p>
+                    <a href="organised-clinic.html" class="btn btn-primary">See the roadmap</a>
                 </article>
 
-                <!-- Block 3: Patient Engagement (Video Left) -->
-                <article class="ps-block ps-block-left animate-on-scroll">
-                    <div class="ps-media">
-                        <div class="ps-animation-placeholder">
-                            <div class="ps-animation-content">
-                                <picture>
-                                    <source srcset="assets/photos/problem-solution/patientengage.webp" type="image/webp">
-                                    <img src="assets/photos/problem-solution/patientengage.webp"
-                                         alt="Patient Engagement: QR technology informs patients of eligible services in real-time, converting waiting room downtime into service uptake"
-                                         class="ps-scene-image"
-                                         width="1376"
-                                         height="768">
-                                </picture>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="ps-content-wrapper">
-                        <div class="ps-problem-tag">The Problem</div>
-                        <h3 class="ps-heading">Patients Don't Know What They're Eligible For</h3>
-                        <p class="ps-description">Health assessments and care plans get poor traction because patients simply don't know what they're entitled to. Meanwhile the feedback box fills with made-up surveys to tick AGPAL boxes.</p>
-                        <div class="ps-solution-box">
-                            <span class="ps-solution-tag">ClinicIQ Solution</span>
-                            <strong>Patient Engagement System</strong>
-                            <p>QR technology in the waiting room that informs patients of their eligibility in real-time. Same system collects genuine patient feedback that alerts managers to issues needing attention.</p>
-                            <p class="ps-impact"><strong>Impact:</strong> Convert waiting room downtime into service uptake. Patients discover eligible services — the practice captures revenue it was leaving on the table.</p>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Block 4: Task Management (Video Right) -->
-                <article class="ps-block ps-block-right animate-on-scroll">
-                    <div class="ps-content-wrapper">
-                        <div class="ps-problem-tag">The Problem</div>
-                        <h3 class="ps-heading">Tasks Fall Through Cracks</h3>
-                        <p class="ps-description">Monthly checks missed. Room restocking happens sometimes, not always. You're the one carrying it all in your head — a heavy mental load, and missed tasks mean missed billings.</p>
-                        <div class="ps-solution-box">
-                            <span class="ps-solution-tag">ClinicIQ Solution</span>
-                            <strong>Centralised Task Manager</strong>
-                            <p>Centralised task manager accessible to the whole team. Allocate recurring or one-off ad-hoc tasks to specific staff. See who did what-and who hasn't.</p>
-                            <p class="ps-impact"><strong>Impact:</strong> Reduce the chance of tasks being missed by making recurring and ad-hoc work visible to the whole team. This supports timely billing and good documentation — it does not guarantee compliance, which depends on many factors.</p>
-                        </div>
-                    </div>
-                    <div class="ps-media">
-                        <div class="ps-animation-placeholder">
-                            <div class="ps-animation-content">
-                                <picture>
-                                    <source srcset="assets/photos/problem-solution/tasks.webp" type="image/webp">
-                                    <img src="assets/photos/problem-solution/tasks.webp"
-                                         alt="Centralised Task Manager: reduce mental overhead and keep tasks visible across the team with shared tracking"
-                                         class="ps-scene-image"
-                                         width="1376"
-                                         height="768">
-                                </picture>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Block 5: Stock Management (Video Left) -->
-                <article class="ps-block ps-block-left animate-on-scroll">
-                    <div class="ps-media">
-                        <div class="ps-animation-placeholder">
-                            <div class="ps-animation-content">
-                                <picture>
-                                    <source srcset="assets/photos/problem-solution/stock.webp" type="image/webp">
-                                    <img src="assets/photos/problem-solution/stock.webp"
-                                         alt="cIQventory stock management: AI-powered inventory tracking with expiration alerts and predictive reordering to protect patients and revenue"
-                                         class="ps-scene-image"
-                                         width="1376"
-                                         height="768">
-                                </picture>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="ps-content-wrapper">
-                        <div class="ps-problem-tag">The Problem</div>
-                        <h3 class="ps-heading">Stock Management Headaches</h3>
-                        <p class="ps-description">The vaccine fridge runs your afternoon: stock runs out mid-clinic, expired vials mean risk and paperwork, and ad-hoc ordering ties up the practice's capital.</p>
-                        <div class="ps-solution-box">
-                            <span class="ps-solution-tag">ClinicIQ Solution</span>
-                            <strong>cIQventory stock management</strong>
-                            <p>AI-powered stock manager (formerly Smart Stock) that works alongside Best Practice. Bulk entries using AIR data. Email/SMS alerts on expiring stock and low inventory. Generate insights for smarter ordering.</p>
-                            <p class="ps-impact"><strong>Impact:</strong> Reduce vaccine wastage with expiry alerts and reorder reminders. This supports safer stock handling and smoother appointment flow; actual results depend on usage and your practice workflow.</p>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Block 6: Policy AI Assistant (Video Right) -->
-                <article class="ps-block ps-block-right animate-on-scroll">
-                    <div class="ps-content-wrapper">
-                        <div class="ps-problem-tag">The Problem</div>
-                        <h3 class="ps-heading">Hours of Repetitive Typing</h3>
-                        <p class="ps-description">Billing notes, WorkCover certificates, the same clinical documentation — typed fresh, every shift. And when you need a reliable answer, you have to hunt someone down to ask.</p>
-                        <div class="ps-solution-box">
-                            <span class="ps-solution-tag">ClinicIQ Solution</span>
-                            <strong>Policy AI Assistant</strong>
-                            <p>Local HTML file with pre-configured note templates. Connects to a RAG AI agent trained on your company policies and FAQs. Ask questions like you're talking to your company SME/expert.</p>
-                            <p class="ps-impact"><strong>Impact:</strong> Reduce repetitive typing with quick reference answers, so staff can stay focused on higher-value work without interrupting colleagues. Actual gains depend on your setup and usage.</p>
-                        </div>
-                    </div>
-                    <div class="ps-media">
-                        <div class="ps-animation-placeholder">
-                            <div class="ps-animation-content">
-                                <picture>
-                                    <source srcset="assets/photos/problem-solution/rag.webp" type="image/webp">
-                                    <img src="assets/photos/problem-solution/rag.webp"
-                                         alt="Policy AI Assistant: RAG AI agent trained on company policies provides instant reliable answers without interrupting colleagues"
-                                         class="ps-scene-image"
-                                         width="1376"
-                                         height="768">
-                                </picture>
-                            </div>
-                        </div>
-                    </div>
+                <!-- Path 3: Income -->
+                <article class="path-card animate-on-scroll">
+                    <span class="path-card-tag">Income</span>
+                    <h3>Turn nurse time into income</h3>
+                    <p class="path-card-desc">Where nurse-led work becomes practice revenue and savings — MBS items, PIP QI payments, recalls and leak-stopping, in five steps.</p>
+                    <ul class="path-card-steps">
+                        <li><span class="step-no">1</span>Bill the nurse-led items</li>
+                        <li><span class="step-no">2</span>Claim the PIP QI payment</li>
+                        <li><span class="step-no">3</span>Make recalls convert</li>
+                        <li><span class="step-no">4</span>Stop the stock leaks</li>
+                        <li><span class="step-no">5</span>Sanity-check the spend</li>
+                    </ul>
+                    <p class="path-card-outcome">Built from published MBS &amp; PIP QI figures — never invented savings claims</p>
+                    <a href="practice-income.html" class="btn btn-primary">See the roadmap</a>
                 </article>
             </div>
 
             <div class="ps-footer">
-                <p class="ps-footer-text">Built by a Registered Nurse who's done these workflows</p>
-                <a href="automations.html" class="btn btn-primary ps-cta">Explore Overlays</a>
+                <a href="automations.html" class="btn btn-secondary ps-cta">See all the tools behind these paths</a>
             </div>
         </div>
     </section>
@@ -951,63 +824,20 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3>ClinicIQ Solutions</h3>
-                    <p>AI tools, calculators and overlays for Australian GP practices.</p>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Resources</h4>
-                        <ul>
-                            <li><a href="blog.html">Blog</a></li>
-                            <li><a href="faq.html">FAQ</a></li>
-                            <li><a href="security.html">Security &amp; Trust</a></li>
-                            <li><a href="glossary.html">Glossary</a></li>
-                            <li><a href="downloads.html">Downloads</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Product Suite</h4>
-                        <ul>
-                            <li><a href="nursepod.html">NursEpod</a></li>
-                            <li><a href="ciqventory.html">cIQventory</a></li>
-                            <li><a href="pipqi.html">PipQBoard</a></li>
-                            <li><a href="docsert.html">Docsert AI</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Company</h4>
-                        <ul>
-                            <li><a href="about.html">Our Story</a></li>
-                            <li><a href="about.html">Meet the Founder</a></li>
-                            <li><a href="automations.html">Product Suite</a></li>
-                            <li><a href="automations.html">All Services</a></li>
-                            <li><a href="#contact">Contact</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Connect</h4>
-                        <ul>
-                            <li><a href="#newsletter">Stay Connected</a></li>
-                            <li><a href="#contact">Contact</a></li>
-                            <li><a href="booking.html">Book a Call</a></li>
-                            <li><a href="#contact">Support</a></li>
-                        </ul>
+    <div id="site-footer"></div>
+    <noscript>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-bottom">
+                    <p>&copy; 2026 ClinicIQ Solutions (ABN 55 882 511 758). All rights reserved. Android is a trademark of Google LLC.</p>
+                    <div class="footer-legal">
+                        <a href="/privacy-policy.html">Privacy Policy</a>
+                        <a href="/terms-of-service.html">Terms of Service</a>
                     </div>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 ClinicIQ Solutions (ABN 55 882 511 758). All rights reserved. Android is a trademark of Google LLC.</p>
-                <div class="footer-legal">
-                    <a href="privacy-policy.html">Privacy Policy</a>
-                    <a href="terms-of-service.html">Terms of Service</a>
-                </div>
-            </div>
-        </div>
-    </footer>
+        </footer>
+    </noscript>
 
     <!-- Scroll to Top Button -->
     <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
@@ -1173,7 +1003,7 @@
     <script src="hero-video-loader.js?v=5"></script>
     <!-- Main Application Script -->
         <script src="js/home-page.js?v=2"></script>
-    <script type="module" src="script.js?v=2.4"></script>
+    <script type="module" src="script.js?v=2.6"></script>
     <script src="enhancements.js?v=2" defer></script>
 
     <!-- Videos: popup modal player. Bento card click opens modal with the video playing large. -->

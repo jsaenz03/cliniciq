@@ -26,6 +26,12 @@ ClinicIQ automation clients have reported saving time on documentation and admin
 - [cIQventory](https://cliniciq.com.au/ciqventory.html): Tracks vaccines and medical stock for Australian GP clinics — expiry alerts, QR stock takes and reorder lists. Non-PHI by design. Free to start.
 - [Camog](https://cliniciq.com.au/camog.html): Clinical photo documentation for Windows — capture with recorded consent, review timelines and compare, encrypted and offline. 14-day free trial.
 
+## Roadmaps
+
+- [Accreditation Roadmap](https://cliniciq.com.au/accreditation.html): Five steps from "where do we start?" to survey-ready against the RACGP Standards (6th edition) — free checklist, policy templates, cold chain, AI inventory, evidence loop. Aligned to, not endorsed by, the RACGP.
+- [Organised Clinic Roadmap](https://cliniciq.com.au/organised-clinic.html): Five steps to run the GP-clinic shift on a system instead of memory — run-sheets, QR stock takes, fridge watch, consented photos, monthly reviews.
+- [Practice Income Roadmap](https://cliniciq.com.au/practice-income.html): Five levers of GP practice income — nurse-led MBS items, the PIP QI payment, recalls, stock leaks and the spend check. Every figure published and sourced; no invented savings claims.
+
 ## Learn more
 
 - [About](https://cliniciq.com.au/about.html): Founder story and credentials (John Saenz, Registered Nurse & Founder).

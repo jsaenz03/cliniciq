@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Cookie consent & Google Analytics (opt-out) -->
+    <script src="cookie-consent.js?v=1"></script>
+    <title>The Organised Clinic Roadmap — Run Your GP Practice on a System | ClinicIQ</title>
+    <meta name="description" content="A five-step roadmap to an organised GP clinic: run-sheets instead of memory, QR stock takes, vaccine fridge watch, consented clinical photos and data reviews. Free to start on every app.">
+    <meta name="keywords" content="organised GP clinic, clinic run sheet, practice task management, vaccine fridge management, GP stock management, clinical photo consent, practice systems">
+
+    <!-- Service Worker Cleanup: Moved to PerformanceOptimizations class in script.js -->
+    <!-- This prevents blocking the page load event (was causing 20+ second delays) -->
+
+    <!-- Self-hosted Ubuntu Fonts - Preload all weights to prevent FOUT -->
+    <link rel="preload" href="fonts/Ubuntu-Light.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="fonts/Ubuntu-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="fonts/Ubuntu-Medium.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="fonts/Ubuntu-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="fonts/fonts.css?v=1">
+
+    <!-- Canonical Tag -->
+    <link rel="canonical" href="https://cliniciq.com.au/organised-clinic.html">
+
+    <!-- Preload Critical CSS -->
+    <link rel="preload" href="styles.css?v=4.0" as="style">
+    <link rel="preload" href="photos/cliniciq-logo.webp" as="image" type="image/webp">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css?v=4.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="photos/hero/top.png">
+    <link rel="apple-touch-icon" href="photos/hero/top.png">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="The Organised Clinic Roadmap — Run Your GP Practice on a System | ClinicIQ">
+    <meta property="og:description" content="A five-step roadmap to an organised GP clinic: run-sheets, QR stock takes, fridge watch, consented photos and data reviews. Free to start.">
+    <meta property="og:image" content="https://cliniciq.com.au/photos/cliniciq-logo.webp">
+    <meta property="og:url" content="https://cliniciq.com.au/organised-clinic.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ClinicIQ Solutions">
+    <meta property="og:locale" content="en_AU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Organised Clinic Roadmap — Run Your GP Practice on a System | ClinicIQ">
+    <meta name="twitter:description" content="A five-step roadmap to an organised GP clinic: run-sheets, QR stock takes, fridge watch, consented photos and data reviews. Free to start.">
+    <meta name="twitter:image" content="https://cliniciq.com.au/photos/cliniciq-logo.webp">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ClinicIQ Solutions",
+      "alternateName": "ClinicIQ",
+      "url": "https://cliniciq.com.au/",
+      "logo": "https://cliniciq.com.au/photos/cliniciq-logo.webp",
+      "description": "AI tools and automation for Australian GP clinics. Workflows, calculators and templates designed by a Registered Nurse. Free to start.",
+      "email": "admin@cliniciq.com.au",
+      "taxID": "55 882 511 758",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Wollongong",
+        "addressRegion": "NSW",
+        "addressCountry": "AU"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cliniciq"
+      ],
+      "knowsAbout": [
+        "Healthcare Automation",
+        "GP Clinic Management",
+        "Medical Practice Software",
+        "Healthcare IT Solutions",
+        "RACGP Standards"
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cliniciq.com.au/"},
+        {"@type": "ListItem", "position": 2, "name": "Organised Clinic Roadmap", "item": "https://cliniciq.com.au/organised-clinic.html"}
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "The Organised Clinic Roadmap — Run Your GP Practice on a System",
+      "description": "A five-step roadmap to an organised GP clinic: run-sheets instead of memory, QR stock takes, vaccine fridge watch, consented clinical photos and data reviews.",
+      "url": "https://cliniciq.com.au/organised-clinic.html",
+      "inLanguage": "en-AU",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "ClinicIQ Solutions",
+        "url": "https://cliniciq.com.au/"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Do we need all five apps to run an organised clinic?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Start with whichever step targets the work eating your shift — for most clinics that's the run-sheet (NursEpod) or the stocklist (cIQventory), both free to start. Each step stands on its own; the roadmap just puts them in a sensible order."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long does setup take?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The first two steps fit in an afternoon: create your NursEpod organisation and add the recurring routines, then build the cIQventory stocklist. Labels print from the app, and from then on a stock take is scanning rather than counting. Fridge watch and photo consent ride on top of that setup."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What does it cost?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every app on the roadmap is free to start. NursEpod Unlimited is $39/month per organisation; cIQventory and PipQBoard Pro are $29/month each; Camog has a 14-day trial with annual plans. The four Pro tools bundle for $99/month instead of $126 bought separately."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does NursEpod store patient information?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is privacy-aware by design: NursEpod warns before potentially identifying patient details are saved to a task, and calendars, tasks and conversations never leave your organisation. cIQventory is non-PHI by design — it tracks products, not patients. Camog stores photos encrypted on the clinic computer, never in the cloud."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "We're a solo-nurse practice — does this still apply?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — arguably more. When one person carries the run-sheet, the stocklist and the fridge checks in their head, leave and sick days become single points of failure. NursEpod's free plan covers your first two team members, so the system survives the day you're not there."
+            }
+        }
+    ]
+}
+    </script>
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Left: Logo -->
+            <div class="nav-left">
+                <div class="nav-logo">
+                    <a href="index.html" class="logo-link" aria-label="ClinicIQ Solutions">
+                        <img src="photos/cliniciq-logo.webp"
+                             alt="ClinicIQ Solutions"
+                             class="logo-image"
+                             width="1600"
+                             height="900"
+                             loading="eager">
+                    </a>
+                </div>
+            </div>
+
+            <!-- Center: Navigation -->
+            <div class="nav-center">
+                <!-- Desktop Navigation -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link" role="button" aria-haspopup="true">Services</a>
+                        <div class="dropdown-menu mega-dropdown">
+                            <div class="dropdown-grid">
+                                <a href="automations.html" class="dropdown-card">
+                                    <div class="dropdown-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                                    </div>
+                                    <div class="dropdown-content">
+                                        <strong>Automations</strong>
+                                        <small>Workflow automation</small>
+                                    </div>
+                                </a>
+                                <a href="calculators.html" class="dropdown-card">
+                                    <div class="dropdown-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="8" y1="14" x2="8" y2="14"/></svg>
+                                    </div>
+                                    <div class="dropdown-content">
+                                        <strong>Calculators</strong>
+                                        <small>Business tools</small>
+                                    </div>
+                                </a>
+                                <a href="downloads.html" class="dropdown-card">
+                                    <div class="dropdown-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                    </div>
+                                    <div class="dropdown-content">
+                                        <strong>Downloads</strong>
+                                        <small>Free resources</small>
+                                    </div>
+                                </a>
+                                <a href="websites.html" class="dropdown-card">
+                                    <div class="dropdown-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                                    </div>
+                                    <div class="dropdown-content">
+                                        <strong>Websites</strong>
+                                        <small>Web design</small>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <!-- CTA Button -->
+            <a href="contact.html#contact" class="btn btn-primary nav-cta">Get Started</a>
+        </div>
+    </nav>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="camog-store pp-hero" id="overview">
+        <div class="container">
+            <div class="camog-store-grid">
+                <div class="camog-store-info">
+                    <div class="camog-store-badge">
+                        <span class="camog-store-badge-text">
+                            <span class="camog-store-eyebrow">ClinicIQ Roadmap</span>
+                            <span class="camog-store-badge-name">The Organised Clinic</span>
+                        </span>
+                    </div>
+                <h1 class="camog-store-title">Run the shift on a system, not memory</h1>
+                <p class="camog-store-desc">Most clinics don't lack effort — they lack a system the whole team can see. This roadmap turns the things your practice repeats by hand into five steps: routines on a shared run-sheet, stock that scans instead of hides, a fridge on watch, photos that are consented and findable, and a monthly look at the numbers. Free to start on every app.</p>
+                    <div class="camog-store-actions">
+                        <a href="nursepod.html" class="btn btn-primary">Start with the run-sheet</a>
+                        <a href="#roadmap" class="btn btn-secondary">See the five steps</a>
+                    </div>
+                </div>
+                <div class="camog-store-media">
+                    <img src="assets/photos/blog/Clinic%20Task%20Run-Sheet.webp" alt="A clinic task run-sheet keeping the day's routines visible for the whole practice team" width="1376" height="768" loading="eager" decoding="async" fetchpriority="high">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Answer-first intro: the 40-60 word direct answer -->
+    <section class="pilot-section" id="what-is">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The roadmap in one paragraph</h2>
+                <p class="section-subtitle">Put the clinic's recurring routines on a shared run-sheet with NursEpod. Take stock by scanning QR labels with cIQventory instead of counting shelves. Let the same app watch expiry dates and fridge checks. Capture clinical photos with recorded consent through Camog. Then review completion rings, overdue tasks and your PipQBoard measures once a month — an hour that keeps the whole system honest.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The five-step roadmap -->
+    <section class="roadmap-section" id="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The five steps</h2>
+                <p class="section-subtitle">Start wherever the work eats your shift most — the order below is the most common one.</p>
+            </div>
+            <ol class="roadmap-rail">
+                <li class="roadmap-step">
+                    <div class="roadmap-step-marker" aria-hidden="true">1</div>
+                    <div class="roadmap-step-card">
+                        <h3>Put routines on a run-sheet</h3>
+                        <p>Fridge checks, recalls, cleaning schedules, restocks — add each recurring routine to NursEpod's shared calendar once and it materialises on its own. Every completion is attributed to a team member, so handover takes minutes and nothing depends on who stayed back.</p>
+                        <div class="roadmap-step-tools">
+                            <a href="nursepod.html" class="tool-chip">NursEpod — free for your first two team members</a>
+                            <a href="blog/clinic-task-run-sheet-gp-practice.html" class="tool-chip">Guide: the clinic task run-sheet</a>
+                        </div>
+                        <img class="roadmap-step-media" src="assets/photos/problem-solution/tasks.webp" alt="Centralised task manager keeping recurring clinic routines visible to the whole team" width="1376" height="768" loading="lazy" decoding="async">
+                    </div>
+                </li>
+                <li class="roadmap-step">
+                    <div class="roadmap-step-marker" aria-hidden="true">2</div>
+                    <div class="roadmap-step-card">
+                        <h3>Take stock in minutes</h3>
+                        <p>Build the cIQventory stocklist once, print the QR labels, and from then on a stock take is scanning rather than counting. Low-stock and expiry alerts mean you find out about the last box before it's needed — not after it's gone.</p>
+                        <div class="roadmap-step-tools">
+                            <a href="ciqventory.html" class="tool-chip">cIQventory — free up to 15 products</a>
+                            <a href="blog/gp-clinic-stock-take-checklist.html" class="tool-chip">Guide: the GP clinic stock take</a>
+                        </div>
+                        <img class="roadmap-step-media" src="assets/photos/blog/GP%20Clinic%20Stock%20Take.webp" alt="GP clinic stock take: scanning and counting treatment room stock" width="1376" height="768" loading="lazy" decoding="async">
+                    </div>
+                </li>
+                <li class="roadmap-step">
+                    <div class="roadmap-step-marker" aria-hidden="true">3</div>
+                    <div class="roadmap-step-card">
+                        <h3>Put the fridge on watch</h3>
+                        <p>The vaccine fridge is the highest-stakes stock in the building. cIQventory's expiry alerts and reorder reminders sit on top of your Strive for 5 routines, and the fridge checks from step 1 build the documented cold-chain trail that keeps audits boring.</p>
+                        <div class="roadmap-step-tools">
+                            <a href="blog/gp-vaccine-fridge-management.html" class="tool-chip">Guide: vaccine fridge management</a>
+                            <a href="blog/vaccine-cold-chain-checklist.html" class="tool-chip">Cold chain checklist (Strive for 5)</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="roadmap-step">
+                    <div class="roadmap-step-marker" aria-hidden="true">4</div>
+                    <div class="roadmap-step-card">
+                        <h3>Consent &amp; file clinical photos</h3>
+                        <p>Wound and skin photos taken on a personal phone live dangerously: unconsented, unfiled, unretrievable. Camog captures the photo with recorded consent and review timelines, encrypted on the clinic computer — never in the cloud — and makes last month's photo findable in seconds.</p>
+                        <div class="roadmap-step-tools">
+                            <a href="camog.html" class="tool-chip">Camog — 14-day trial</a>
+                            <a href="blog/clinical-photo-consent-workflow.html" class="tool-chip">Guide: photo consent &amp; documentation</a>
+                        </div>
+                        <img class="roadmap-step-media" src="photos/apps/camog-capture.webp" alt="Clinician photographing a skin lesion with recorded consent" width="1280" height="720" loading="lazy" decoding="async">
+                    </div>
+                </li>
+                <li class="roadmap-step">
+                    <div class="roadmap-step-marker" aria-hidden="true">5</div>
+                    <div class="roadmap-step-card">
+                        <h3>Review the numbers</h3>
+                        <p>Once a month, look at completion rings and the overdue triage list in NursEpod, and your quality measures in PipQBoard. One hour that tells you whether the system is running — and turns "I think we're on top of it" into a documented answer.</p>
+                        <div class="roadmap-step-tools">
+                            <a href="pipqi.html" class="tool-chip">PipQBoard — free to start</a>
+                            <a href="blog/pip-qi-data-checklist.html" class="tool-chip">Guide: the PIP QI data checklist</a>
+                        </div>
+                    </div>
+                </li>
+            </ol>
+
+            <div class="worth-band">
+                <h3>What this path is worth</h3>
+                <ul class="worth-list">
+                    <li><strong>Wastage is real, and published:</strong> $25.9 million in Australian vaccines lost to cold-chain breaches between 2014 and 2019 — about 747,000 destroyed doses (<a href="blog/gp-vaccine-fridge-management.html">sources on the vaccine fridge post</a>).</li>
+                    <li><strong>Process halves losses:</strong> in NSW, after a structured breach-assessment procedure was introduced, the average value of vaccines lost per breach fell from about $4,500 in 2018 to about $2,300 in 2019 (<a href="blog/gp-vaccine-fridge-management.html">vaccine fridge guide</a>).</li>
+                    <li><strong>Expired stock leaks quietly:</strong> practices commonly lose hundreds of dollars a quarter to stock expiring on the shelf (<a href="blog/gp-clinic-stock-take-checklist.html">stock-take guide</a>).</li>
+                    <li><strong>The hours add up too</strong> — estimate yours with the <a href="calculators.html">time savings and productivity calculators</a>, or follow the <a href="practice-income.html">income roadmap</a> for the revenue side.</li>
+                </ul>
+                <p class="worth-note">Industry figures from published sources as cited on the linked pages — not ClinicIQ savings claims. Your practice's actual savings depend on current wastage, stock volumes and usage. Every app on this roadmap is free to start.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Organised-clinic FAQ</h2>
+                <p class="section-subtitle">The questions practices ask before starting.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Do we need all five apps to run an organised clinic?</h3>
+                    <p>No. Start with whichever step targets the work eating your shift — for most clinics that's the run-sheet (NursEpod) or the stocklist (cIQventory), both free to start. Each step stands on its own; the roadmap just puts them in a sensible order.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How long does setup take?</h3>
+                    <p>The first two steps fit in an afternoon: create your NursEpod organisation and add the recurring routines, then build the cIQventory stocklist. Labels print from the app, and from then on a stock take is scanning rather than counting. Fridge watch and photo consent ride on top of that setup.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What does it cost?</h3>
+                    <p>Every app on the roadmap is free to start. NursEpod Unlimited is $39/month per organisation; cIQventory and PipQBoard Pro are $29/month each; Camog has a 14-day trial with annual plans. The four Pro tools bundle for $99/month instead of $126 bought separately.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Does NursEpod store patient information?</h3>
+                    <p>It is privacy-aware by design: NursEpod warns before potentially identifying patient details are saved to a task, and calendars, tasks and conversations never leave your organisation. cIQventory is non-PHI by design — it tracks products, not patients. Camog stores photos encrypted on the clinic computer, never in the cloud.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>We're a solo-nurse practice — does this still apply?</h3>
+                    <p>Yes — arguably more. When one person carries the run-sheet, the stocklist and the fridge checks in their head, leave and sick days become single points of failure. NursEpod's free plan covers your first two team members, so the system survives the day you're not there.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="portfolio-cta" id="try">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Start With the Step That Stings Most</h2>
+                <p>Run-sheet, stocklist, fridge, photos or numbers — pick the one, set it up this week, free.</p>
+                <div class="cta-buttons">
+                    <a href="nursepod.html" class="btn btn-primary">Start with NursEpod</a>
+                    <a href="automations.html#product-suite" class="btn btn-secondary">See the full suite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pilot-section" id="more">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Part of the ClinicIQ suite</h2>
+                <p class="section-subtitle">This roadmap sits alongside the <a href="accreditation.html">accreditation roadmap</a> and the <a href="practice-income.html">income roadmap</a>. The apps it draws on — <a href="nursepod.html">NursEpod</a>, <a href="ciqventory.html">cIQventory</a>, <a href="camog.html">Camog</a>, <a href="pipqi.html">PipQBoard</a> — are free to start, and the four Pro tools bundle for $99/month. Related reading: the <a href="blog/flu-clinic-run-sheet-practice-nurses.html">flu clinic run-sheet</a> and the <a href="blog/gpccmp-documentation-workflow.html">GPCCMP documentation workflow</a>.</p>
+                <p class="section-subtitle" style="font-size: 0.85rem;">Page last updated: 17/12/2026</p>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <div id="site-footer"></div>
+    <noscript>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-bottom">
+                    <p>&copy; 2026 ClinicIQ Solutions (ABN 55 882 511 758). All rights reserved. Android is a trademark of Google LLC.</p>
+                    <div class="footer-legal">
+                        <a href="/privacy-policy.html">Privacy Policy</a>
+                        <a href="/terms-of-service.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </noscript>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 4L3 11L4.5 12.5L10 7L15.5 12.5L17 11L10 4Z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Chat Bot -->
+    <div class="chat-widget" id="chat-widget">
+        <div class="chat-toggle" id="chat-toggle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M20 2H4C2.9 2 2 2.9 2 4V16C2 17.1 2.9 18 4 18H8L12 22L16 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="currentColor"/>
+                <circle cx="8" cy="10" r="1.5" fill="#F5F1E6"/>
+                <circle cx="12" cy="10" r="1.5" fill="#F5F1E6"/>
+                <circle cx="16" cy="10" r="1.5" fill="#F5F1E6"/>
+            </svg>
+        </div>
+
+        <div class="chat-container" id="chat-container">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <h4>ClinicIQ Assistant</h4>
+                    <span class="chat-status">Online</span>
+                </div>
+                <div class="chat-header-actions">
+                    <button class="chat-end-conversation" id="chat-end-conversation" title="End Conversation" style="display: none;">
+                        End
+                    </button>
+                    <button class="chat-close" id="chat-close" title="Minimize chat">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                            <path d="M3 9H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- User Identification Form (shown when no user identification exists) -->
+                <div class="chat-identification-form" id="chat-identification-form" style="display: none;">
+                    <div class="identification-form-content">
+                        <h4>Let's Get Started</h4>
+                            <p style="font-size: 0.72rem; opacity: 0.75; margin: 0 0 0.75rem;">Please don&rsquo;t enter patient-identifiable details &mdash; describe your workflows generally.</p>
+
+                        <form id="chat-identification-form-element" class="identification-form" novalidate>
+                            <div class="form-group">
+                                <input type="text" id="chat-user-name" name="name" class="form-input" required
+                                       aria-required="true" placeholder=" " autocomplete="name">
+                                <label for="chat-user-name" class="form-label">Your Name *</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="chat-user-email" name="email" class="form-input" required
+                                       aria-required="true" placeholder=" " autocomplete="email">
+                                <label for="chat-user-email" class="form-label">Email Address *</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="tel" id="chat-user-phone" name="phone" class="form-input"
+                                       placeholder=" " autocomplete="tel">
+                                <label for="chat-user-phone" class="form-label">Phone Number (optional)</label>
+                            </div>
+
+                            <button type="submit" id="chat-start-button" class="start-chat-button">
+                                <span class="button-text">Start Chat</span>
+                                <span class="button-loading" style="display: none;">Starting Chat...</span>
+                            </button>
+
+                            <div class="chat-form-error" id="chat-form-error" role="alert" aria-live="polite" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Welcome Message (shown when user identification exists) -->
+                <div class="chat-message bot-message" id="welcome-message" style="display: none;">
+                    <div class="message-content">
+                        <p>Welcome to ClinicIQ Solutions! 👋</p>
+                            <p>Happy to help with our tools for your practice — NursEpod, Docsert AI, the calculators — or booking a consultation. What would you like to know?</p>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+
+                <!-- Conversation Ended Message (shown when conversation ends) -->
+                <div class="chat-message bot-message" id="conversation-ended-message" style="display: none;">
+                    <div class="message-content">
+                        <p>Thank you for chatting with us! 🎉</p>
+                        <p>Your conversation has been ended. If you need further assistance, feel free to start a new conversation.</p>
+                        <button class="btn btn-primary start-new-chat-btn" id="start-new-chat-btn" style="margin-top: 1rem;">
+                            Start New Conversation
+                        </button>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+            </div>
+
+            <div class="chat-input-container" style="display: none;">
+                <form class="chat-form" id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Type your message..." autocomplete="off" aria-label="Chat message">
+                    <button type="submit" class="chat-send" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Social Media Sidebar -->
+    <aside class="social-sidebar" aria-label="Social media links">
+        <a href="https://www.facebook.com/cliniciq.au" class="social-button facebook" aria-label="Follow us on Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+        </a>
+        <a href="https://www.instagram.com/accutechnurse/" class="social-button instagram" aria-label="Follow us on Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.163c3.204 0 3.584 0.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+        </a>
+        <a href="https://wa.me/61452540385" class="social-button whatsapp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/john-saenz-39113751" class="social-button linkedin" aria-label="Follow us on LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+        </a>
+    </aside>
+
+    <script type="module" src="script.js?v=2.6"></script>
+    <script src="enhancements.js?v=2" defer></script>
+</body>
+</html>

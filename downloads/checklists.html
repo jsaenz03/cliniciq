@@ -17,9 +17,9 @@
     <!-- Canonical Tag -->
     <link rel="canonical" href="https://cliniciq.com.au/downloads/checklists.html">
     <!-- Preload Critical CSS -->
-    <link rel="preload" href="../styles.css?v=3.0" as="style">
+    <link rel="preload" href="../styles.css?v=4.0" as="style">
     <!-- CSS -->
-    <link rel="stylesheet" href="../styles.css?v=3.0">
+    <link rel="stylesheet" href="../styles.css?v=4.0">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="../photos/hero/top.png">
 
@@ -57,6 +57,13 @@
       ]
     }
     </script>
+    <style>
+        /* Uniform card sizes once the benefits grid shows 2 columns (2x2);
+           natural card heights on the single-column mobile layout */
+        @media (min-width: 940px) {
+            .services-grid { grid-auto-rows: 1fr; }
+        }
+    </style>
 </head>
 <body>
         <a href="#main-content" class="skip-to-content">Skip to main content</a>
@@ -134,37 +141,6 @@
         </div>
     </header>
 
-    <!-- Benefits Section -->
-    <section class="services-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Why Use Our Checklists?</h2>
-            </div>
-            <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
-                <div class="service-card">
-                    <div class="service-icon">✅</div>
-                    <h3 class="service-title">RACGP Aligned</h3>
-                    <p class="service-description">All checklists are structured around the RACGP Standards for General Practices (6th ed.), released on 26 August 2026. Accreditation surveys currently proceed against the 5th edition while the Australian Commission on Safety and Quality in Health Care confirms transition arrangements, and all practices will move to the 6th edition after that transition period — practices are encouraged to begin implementing the 6th edition now. Using these checklists does not guarantee accreditation, which is assessed by independent surveyors.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">📋</div>
-                    <h3 class="service-title">PIP QI Ready</h3>
-                    <p class="service-description">Track your Practice Incentives Program Quality Improvement measures with structured checklists.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">⚡</div>
-                    <h3 class="service-title">Time Saving</h3>
-                    <p class="service-description">Pre-built checklists save hours of preparation time for accreditation visits and self-assessments.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🔄</div>
-                    <h3 class="service-title">Regular Updates</h3>
-                    <p class="service-description">Checklists are updated when the RACGP Standards change, to help you stay current with the requirements. Ongoing compliance remains the practice's responsibility and is assessed by independent surveyors.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Checklists Content -->
     <section class="menu">
         <div class="container">
@@ -207,11 +183,58 @@
                 </ul>
                 <p>Use our <a href="../calculators.html">PIP incentive calculator</a> to estimate your potential payments based on practice size.</p>
             </div>
+        </div>
+    </section>
 
-            <!-- Related Resources -->
+    <!-- Benefits Section (2x2 grid at page bottom) -->
+    <section class="services-section" style="padding: var(--space-3xl) 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Use Our Checklists?</h2>
+            </div>
+            <div class="services-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 2rem;">
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <h3 class="service-title">RACGP Aligned</h3>
+                    <p class="service-description">All checklists are structured around the RACGP Standards for General Practices (6th ed.), released on 26 August 2026. Accreditation surveys currently proceed against the 5th edition while the Australian Commission on Safety and Quality in Health Care confirms transition arrangements, and all practices will move to the 6th edition after that transition period — practices are encouraged to begin implementing the 6th edition now. Using these checklists does not guarantee accreditation, which is assessed by independent surveyors.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><polyline points="9 14 11 16 15 12"/></svg>
+                    </div>
+                    <h3 class="service-title">PIP QI Ready</h3>
+                    <p class="service-description">Track your Practice Incentives Program Quality Improvement measures with structured checklists.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3 class="service-title">Time Saving</h3>
+                    <p class="service-description">Pre-built checklists save hours of preparation time for accreditation visits and self-assessments.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                    </div>
+                    <h3 class="service-title">Regular Updates</h3>
+                    <p class="service-description">Checklists are updated when the RACGP Standards change, to help you stay current with the requirements. Ongoing compliance remains the practice's responsibility and is assessed by independent surveyors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Resources -->
+    <section class="menu">
+        <div class="container">
             <div style="margin-top: 3rem;">
                 <h3 style="color: #2C4A3C; margin-bottom: 1.5rem;">Related Resources</h3>
                 <div style="display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <a href="../accreditation.html" style="display: block; padding: 1rem; background: #f8f9fa; border-radius: 8px; text-decoration: none; color: #2C4A3C;">
+                        <strong>Accreditation Roadmap</strong>
+                        <span style="display: block; font-size: 0.9rem; color: #6c757d; margin-top: 0.25rem;">The five-step path from this checklist to survey-ready</span>
+                    </a>
                     <a href="templates.html" style="display: block; padding: 1rem; background: #f8f9fa; border-radius: 8px; text-decoration: none; color: #2C4A3C;">
                         <strong>Policy Templates</strong>
                         <span style="display: block; font-size: 0.9rem; color: #6c757d; margin-top: 0.25rem;">Policy templates aligned with RACGP guidance</span>
@@ -243,57 +266,20 @@
     <!-- Footer -->
         </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3>ClinicIQ Solutions</h3>
-                    <p>AI tools, calculators and overlays for Australian practice nurses.</p>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Resources</h4>
-                        <ul>
-                            <li><a href="../blog.html">Blog</a></li>
-                            <li><a href="../faq.html">FAQ</a></li>
-                            <li><a href="../security.html">Security &amp; Trust</a></li>
-                            <li><a href="../glossary.html">Glossary</a></li>
-                            <li><a href="../downloads.html">Downloads</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Product Suite</h4>
-                        <ul>
-                            <li><a href="../nursepod.html">NursEpod</a></li>
-                            <li><a href="../ciqventory.html">cIQventory</a></li>
-                            <li><a href="../pipqi.html">PipQBoard</a></li>
-                            <li><a href="../docsert.html">Docsert AI</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Company</h4>
-                        <ul>
-                            <li><a href="../about.html">Our Story</a></li>
-                            <li><a href="../automations.html">Product Suite</a></li>
-                            <li><a href="../automations.html">All Services</a></li>
-                            <li><a href="../contact.html">Contact</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Connect</h4>
-                        <ul>
-                            <li><a href="../index.html#newsletter">Stay Connected</a></li>
-                            <li><a href="../contact.html#contact">Consultation</a></li>
-                            <li><a href="../contact.html#contact">Support</a></li>
-                        </ul>
+    <div id="site-footer"></div>
+    <noscript>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-bottom">
+                    <p>&copy; 2026 ClinicIQ Solutions (ABN 55 882 511 758). All rights reserved. Android is a trademark of Google LLC.</p>
+                    <div class="footer-legal">
+                        <a href="/privacy-policy.html">Privacy Policy</a>
+                        <a href="/terms-of-service.html">Terms of Service</a>
                     </div>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 ClinicIQ Solutions (ABN 55 882 511 758). All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+        </footer>
+    </noscript>
 
     <!-- Scroll to Top Button -->
     <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
@@ -427,6 +413,6 @@
         </a>
     </aside>
 
-    <script type="module" src="../script.js?v=2.2"></script>
+    <script type="module" src="../script.js?v=2.6"></script>
 </body>
 </html>

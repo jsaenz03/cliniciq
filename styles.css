@@ -298,13 +298,15 @@ textarea {
 }
 
 /* ===== BUTTON STYLES ===== */
+/* Standard button = hero-button geometry: padding 14x28, min-height 58 (12x20 / 48px on mobile). */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.875rem 2rem;
+  padding: 0.875rem 1.75rem;
   font-size: 1rem;
   font-weight: 500;
+  line-height: 1.2;
   border-radius: var(--radius-md);
   transition:
     background-color var(--transition-fast),
@@ -313,9 +315,16 @@ textarea {
     transform 0.3s var(--ease-smooth);
   border: 2px solid transparent;
   text-decoration: none;
-  min-height: 48px;
+  min-height: 58px;
   position: relative;
   overflow: hidden;
+}
+
+@media (max-width: 640px) {
+  .btn {
+    padding: 12px 20px;
+    min-height: 48px;
+  }
 }
 
 /* Button press effect */
@@ -455,7 +464,6 @@ textarea {
   align-items: center;
   justify-content: center;
   gap: 2px;
-  padding: 14px 28px;
 }
 
 /* Make hero buttons same width */
@@ -548,11 +556,12 @@ textarea {
   margin-left: var(--space-md);
   margin-right: 6px;
   padding: 6px 20px;
-  border-radius: 20px;
+  border-radius: var(--radius-md);
   font-size: 0.85rem;
   font-weight: 600;
   white-space: nowrap;
   line-height: 1.4;
+  min-height: 48px;
 }
 
 .nav-logo .logo-link {
@@ -1930,7 +1939,9 @@ textarea {
 }
 
 .filter-btn {
-  padding: 0.75rem 1.5rem;
+  padding: 0.625rem 1.25rem;
+  min-height: 44px;
+  font-size: 0.9rem;
   background-color: transparent;
   color: var(--text-primary);
   border: 2px solid var(--border-light);
@@ -2456,7 +2467,6 @@ textarea {
 }
 
 .newsletter-form .form-group .btn {
-  padding: 0.875rem 1.5rem;
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -2531,7 +2541,7 @@ textarea {
   }
 
   .form-group .btn {
-    padding: 0.875rem 2rem;
+    padding: 12px 20px;
   }
 }
 
@@ -2702,8 +2712,6 @@ textarea {
 .contact-form .btn {
   width: 100%;
   margin-top: var(--space-lg);
-  padding: 1rem 2rem;
-  font-size: 1.1rem;
 }
 
 @media (max-width: 1024px) {
@@ -2811,6 +2819,12 @@ textarea {
   opacity: 0.8;
 }
 
+.footer-bottom .footer-trademarks {
+  font-size: 0.75rem;
+  opacity: 0.55;
+  margin-top: 0.25rem;
+}
+
 .footer-legal {
   display: flex;
   gap: var(--space-lg);
@@ -2831,8 +2845,8 @@ textarea {
 @media (max-width: 1024px) {
   .footer-content {
     grid-template-columns: 1fr;
-    gap: var(--space-2xl);
-    text-align: center;
+    gap: var(--space-lg);
+    /* Left-aligned on touch: centred columns read unnatural (matches desktop) */
   }
 
   .footer-brand h3 {
@@ -2856,19 +2870,36 @@ textarea {
 
 @media (max-width: 768px) {
   .footer {
-    padding: var(--space-xl) 0 var(--space-lg); /* 96px top padding is dead space on phones */
+    padding: var(--space-xl) 0 var(--space-md); /* 96px top padding is dead space on phones */
+  }
+
+  .footer-content {
+    /* Section rhythm: 40px between brand and the link grid, matching the grid's
+       row gap — distinct from the tight 36px link rhythm inside each column */
+    gap: 2.5rem;
+    margin-bottom: var(--space-md);
   }
 
   .footer-links {
-    /* Pair columns 2×2 instead of stacking all 4 vertically */
+    /* Pair columns 2×2 instead of stacking all 4 vertically.
+       Row gap 40px vs in-column 16px whitespace (3.5×) so Resources / Product Suite /
+       Company / Connect read as distinct sections, not one uniform list */
     grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-md) var(--space-lg);
+    gap: 2.5rem;
   }
 
-  /* ≥44px tap targets on touch, matching .footer-legal a */
+  .footer-column h4 {
+    margin-bottom: var(--space-xs);
+  }
+
+  /* 36px tap targets (8px pad + 20px line): clearly tighter list rhythm.
+     Above the WCAG 2.5.8 AA 24px floor; deliberately below Apple's 44pt
+     guidance — owner called for visibly compact mobile footer links.
+     (.footer-legal links keep their 44px height.) */
   .footer-column a {
     display: inline-block;
-    padding: 12px 0;
+    padding: 8px 0;
+    line-height: 20px;
   }
 
   .footer-column li {
@@ -2877,8 +2908,19 @@ textarea {
 
   .footer-bottom {
     flex-direction: column;
-    gap: var(--space-md);
-    text-align: center;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    padding-top: var(--space-md);
+  }
+
+  .footer-legal {
+    gap: 12px; /* sm (16px) misses the one-line fit at 390px by 1px */
+    flex-wrap: wrap; /* overflow wraps whole items, never mid-name */
+  }
+
+  .footer-legal a {
+    padding: 12px 0; /* keep the 44px tap height, drop side padding so the row fits one line */
+    white-space: nowrap;
   }
 }
 
@@ -3566,16 +3608,6 @@ textarea {
   gap: var(--space-sm);
 }
 
-.portfolio-actions .btn {
-  font-weight: 600;
-  font-size: 0.95rem;
-  padding: 0.875rem 1.5rem;
-  border-width: 2px;
-  transition: all var(--transition-normal);
-  
-  
-}
-
 .portfolio-actions .btn-primary {
   background-color: var(--outer-space);
   color: var(--text-white);
@@ -3865,10 +3897,6 @@ textarea {
 
 .cta-buttons .btn {
   min-width: 200px;
-  font-weight: 600;
-  font-size: 1.1rem;
-  padding: 1rem 2.5rem;
-  
 }
 
 .portfolio-cta .btn-primary {
@@ -4053,10 +4081,13 @@ textarea {
 }
 
 .download-btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
   color: var(--text-white);
-  padding: 0.5rem 1.25rem;
+  padding: 0.625rem 1.25rem;
+  min-height: 44px;
   border-radius: var(--radius-md);
   text-decoration: none;
   font-weight: 500;
@@ -4186,7 +4217,7 @@ textarea {
   }
 
   .download-btn {
-    padding: 0.4rem 0.8rem;
+    padding: 10px 20px;
     font-size: 0.85rem;
     min-width: 75px;
   }
@@ -7200,18 +7231,19 @@ textarea {
   align-items: center;
   justify-content: center;
   gap: var(--space-xs);
-  padding: 0.875rem 1.25rem;
+  padding: 0.875rem 1.75rem;
   background: var(--primary-navy);
   color: var(--text-white);
   font-weight: 700;
-  font-size: 0.9375rem;
+  font-size: 1rem;
+  line-height: 1.2;
   border-radius: var(--radius-md);
   position: relative;
   overflow: hidden;
   transition: all var(--transition-fast) var(--ease-smooth);
   text-decoration: none;
   border: 2px solid var(--primary-navy);
-  min-height: 48px;
+  min-height: 58px;
   width: 100%;
 }
 
@@ -7275,8 +7307,9 @@ textarea {
   }
 
   .practice-cta {
-    padding: 0.75rem 1rem;
-    font-size: 0.875rem;
+    padding: 12px 20px;
+    min-height: 48px;
+    font-size: 1rem;
   }
 }
 
@@ -8888,5 +8921,391 @@ Only the FIRST following section gets the opaque base + elevation shadow. */
 @media (max-width: 768px) {
   .pp-hero {
     padding-top: 104px;
+  }
+}
+
+/* ===== PATH ROUTER (index.html #paths) ===== */
+.path-section {
+  padding: var(--space-3xl) 0;
+  background: linear-gradient(180deg, #FAFBFD 0%, #F4F7FB 100%);
+  position: relative;
+  overflow-x: clip; /* clip (not hidden) avoids a scroll container that would break position: sticky on .hero */
+}
+
+.path-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(169, 206, 244, 0.25);
+  pointer-events: none;
+}
+
+.path-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.path-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--background-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  transition: transform 0.3s var(--ease-out-expo),
+              box-shadow 0.3s var(--ease-smooth);
+}
+
+.path-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(54, 73, 78, 0.07);
+}
+
+.path-card-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-family: var(--font-display);
+  font-size: 0.8125rem; /* 13px floor */
+
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--primary-green);
+  background: rgba(44, 74, 60, 0.08);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  margin-bottom: var(--space-md);
+}
+
+.path-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--primary-navy);
+  margin-bottom: var(--space-sm);
+}
+
+.path-card-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+}
+
+.path-card-steps {
+  list-style: none;
+  margin: 0 0 var(--space-md);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.path-card-steps li {
+  position: relative;
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Timeline rail: each step draws its segment down to the next node */
+.path-card-steps li:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 24px;
+  height: calc(100% - 24px + 0.65rem);
+  width: 2px;
+  background: var(--border-medium);
+}
+
+.path-card-steps .step-no {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: var(--primary-navy);
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--primary-blue);
+  border-radius: 50%;
+  background: var(--background-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.path-card-outcome {
+  margin-top: auto;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.path-card .btn {
+  /* Full card width: equal-width buttons wrap their labels identically, so the three
+     CTAs always match in height (a shrunken button let "…accreditation roadmap" hit
+     three lines at ~1100px while its neighbours stayed shorter). */
+  align-self: stretch;
+}
+
+/* The footer band here carries only the CTA — the shared .ps-footer spacing comes from
+   .ps-footer-text on automations.html, which this section no longer renders. */
+.path-section .ps-footer {
+  margin-top: var(--space-lg);
+}
+
+@media (max-width: 1024px) {
+  .path-grid {
+    grid-template-columns: 1fr;
+    max-width: 640px;
+  }
+}
+
+/* Match the hero buttons' reduced mobile sizing (styles.css .hero .hero-buttons .btn) */
+@media (max-width: 640px) {
+  .path-card .btn {
+    padding: 12px 20px;
+  }
+}
+
+/* ===== ROADMAP RAIL (accreditation / organised-clinic / practice-income pages) ===== */
+.roadmap-section {
+  padding: var(--space-3xl) 0;
+  background: var(--gradient-section-light);
+  position: relative;
+}
+
+.roadmap-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(169, 206, 244, 0.25);
+  pointer-events: none;
+}
+
+.roadmap-section .section-header {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.roadmap-rail {
+  position: relative;
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  list-style: none;
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.roadmap-rail::before {
+  content: '';
+  position: absolute;
+  top: 28px;
+  bottom: 28px;
+  left: 27px;
+  width: 2px;
+  background: var(--border-medium);
+}
+
+.roadmap-step {
+  position: relative;
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-start;
+}
+
+.roadmap-step-marker {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--background-white);
+  border: 2px solid var(--primary-blue);
+  color: var(--primary-navy);
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.roadmap-step-card {
+  flex: 1;
+  background: var(--background-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+
+.roadmap-step-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--primary-navy);
+  margin-bottom: var(--space-xs);
+}
+
+.roadmap-step-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.roadmap-step-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: var(--space-sm);
+}
+
+.roadmap-step-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  margin-top: var(--space-md);
+}
+
+.tool-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--primary-green);
+  background: rgba(44, 74, 60, 0.08);
+  border: 1px solid rgba(44, 74, 60, 0.2);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+a.tool-chip {
+  text-decoration: none;
+}
+
+a.tool-chip:hover,
+a.tool-chip:focus-visible {
+  background: rgba(44, 74, 60, 0.14);
+  border-color: rgba(44, 74, 60, 0.4);
+}
+
+@media (max-width: 640px) {
+  .roadmap-step {
+    gap: var(--space-sm);
+  }
+
+  .roadmap-step-marker {
+    width: 44px;
+    height: 44px;
+    font-size: 1.15rem;
+  }
+
+  .roadmap-rail::before {
+    left: 21px;
+  }
+
+  .roadmap-step-card {
+    padding: var(--space-md);
+  }
+}
+
+/* ===== WORTH BAND (honest-numbers closer on roadmap pages) ===== */
+.worth-band {
+  max-width: 860px;
+  margin: var(--space-xl) auto 0;
+  background: linear-gradient(145deg, rgba(196, 166, 97, 0.08), rgba(196, 166, 97, 0.03));
+  border: 1px solid rgba(196, 166, 97, 0.35);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+}
+
+.worth-band h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--primary-navy); /* gold-dark measured 4.44:1 on the gold tint — fails; navy is 8.61:1 */
+  margin-bottom: var(--space-md);
+}
+
+.worth-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.worth-list li {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.worth-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+}
+
+.worth-list li strong {
+  color: var(--primary-navy);
+}
+
+.worth-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  padding-top: var(--space-sm);
+}
+
+.worth-note a,
+.worth-list a {
+  color: var(--primary-green); /* gold-dark measured 4.44:1 on the tint — fails for small text */
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.worth-note a:hover,
+.worth-list a:hover {
+  color: var(--primary-navy);
+}
+
+@media (max-width: 640px) {
+  .worth-band {
+    padding: var(--space-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .tool-chip {
+    padding: 0.55rem 1.1rem;
+    min-height: 44px; /* touch-target floor */
   }
 }

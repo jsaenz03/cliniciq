@@ -68,10 +68,21 @@ Templates, checklists and reference resources intended to support practices prep
 - Checklists: https://cliniciq.com.au/downloads/checklists.html — free accreditation checklists for GP clinics aligned to the RACGP Standards (infection control, cold chain, emergencies and more).
 - Templates: https://cliniciq.com.au/downloads/templates.html — free policy templates for GP practices aligned to the RACGP Standards (privacy, infection control, medicines and more).
 
+## Roadmaps
+
+Outcome-led step-by-step roadmaps (free entry on every path):
+
+- [Accreditation Roadmap](https://cliniciq.com.au/accreditation.html) — five steps from "where do we start?" to survey-ready against the RACGP Standards (6th edition): free checklist, 25 free policy templates, cold chain & stock, the Section H AI-tools inventory, and the year-round evidence loop. Aligned to the published Standards; accreditation outcomes are determined by independent surveyors.
+- [Organised Clinic Roadmap](https://cliniciq.com.au/organised-clinic.html) — five steps to run the GP-clinic shift on a system instead of memory: routines on a shared run-sheet (NursEpod), QR stock takes (cIQventory), vaccine fridge watch, consented clinical photos (Camog) and a monthly numbers review (PipQBoard).
+- [Practice Income Roadmap](https://cliniciq.com.au/practice-income.html) — the five levers of GP practice income: billing nurse-led MBS items properly (10997, 701–707), the PIP QI payment (A$5 per SWPE per year, capped A$12,500 per quarter), recalls that convert, stock and cold-chain leaks, and a spend sanity-check. Every figure is published and sourced; ClinicIQ publishes no first-party savings claims.
+
 ## Key reference pages
 
 - Home: https://cliniciq.com.au/
 - Automations (product suite): https://cliniciq.com.au/automations.html
+- Accreditation roadmap: https://cliniciq.com.au/accreditation.html
+- Organised-clinic roadmap: https://cliniciq.com.au/organised-clinic.html
+- Practice-income roadmap: https://cliniciq.com.au/practice-income.html
 - NursEpod: https://cliniciq.com.au/nursepod.html
 - Docsert AI: https://cliniciq.com.au/docsert.html
 - PipQBoard: https://cliniciq.com.au/pipqi.html
