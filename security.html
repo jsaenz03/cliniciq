@@ -75,7 +75,52 @@
         }
         .sec-page .article-title { font-size: clamp(2.75rem, 6vw, 4.5rem); }
         .sec-page .article-excerpt { font-size: 1.15rem; }
-        .sec-page .small-note { font-size: 0.92rem; color: var(--text-secondary, #52616f); margin-top: 0.75rem; }
+        .sec-page .small-note { font-size: 0.92rem; color: var(--text-secondary, #52616f); margin-top: var(--space-lg); }
+        /* Section titles here are bare <h2> elements (no .section-header
+           wrapper), so they fell back to ~20px browser margins and sat
+           almost flush on the card grid. Pin the heading off its intro, and
+           give the grid and the trailing note explicit outer spacing. */
+        .sec-page .faq-section h2 { margin: 0 0 var(--space-lg); }
+        .sec-page .faq-section h2 + p { margin: 0 0 var(--space-lg); }
+        .sec-page .faq-section .faq-grid { margin-top: var(--space-lg); }
+        /* CTA button contrast: the section ground (--primary-navy) and the
+           default .btn-primary fill both resolve to var(--outer-space)
+           (#36494e), so the Contact Us button was invisible until hover.
+           Brand gold with dark ink gives a clearly visible primary. */
+        .sec-page .portfolio-cta .btn-primary {
+            background-color: #C4A661;
+            border-color: #C4A661;
+            color: #2C2A24;
+        }
+        .sec-page .portfolio-cta .btn-primary:hover {
+            background-color: #b3944f;
+            border-color: #b3944f;
+            color: #2C2A24;
+        }
+        /* Rhythm: cards defined by a tone step instead of hairline borders,
+           with roomier internal padding and 16px body copy. The fill is a
+           pale tint of the brand green (#2C4A3C) — green reads as
+           trust/verified on a security page, where amber can read as alert
+           (text on it measures 8.1:1). Hover deepens the tint — no shadows. */
+        .sec-page .faq-item {
+            padding: var(--space-xl);
+            background: #E9EFE7;
+            border: 0;
+            box-shadow: none;
+        }
+        .sec-page .faq-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: var(--space-md);
+        }
+        .sec-page .faq-item p {
+            font-size: 1rem;
+            line-height: 1.65;
+        }
+        .sec-page .faq-item:hover {
+            border-color: transparent;
+            box-shadow: none;
+            background: #DFE9DD;
+        }
     </style>
 </head>
 <body class="sec-page">
