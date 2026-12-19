@@ -17,9 +17,10 @@ PAGES = {
     "flu": "blog/flu-vaccine-stock-management-gp-australia.html",
     "cyber": "blog/cyber-security-gp-clinics.html",
     "camog": "blog/camog-clinical-photo-documentation-faq.html",
+    "nursepod": "blog/nursepod-shared-task-management.html",
 }
 # new cards in blog.html, in expected newest-first display order after the flu card
-CARD_ORDER = ["flu-vaccine-stock-management-gp-australia", "cyber-security-gp-clinics", "camog-clinical-photo-documentation-faq"]
+CARD_ORDER = ["flu-vaccine-stock-management-gp-australia", "cyber-security-gp-clinics", "camog-clinical-photo-documentation-faq", "nursepod-shared-task-management"]
 checks = []
 
 
@@ -52,9 +53,14 @@ for key, rel in PAGES.items():
         target = (ROOT / path.lstrip("/")) if path.startswith("/") else (ROOT / "blog" / path)
         check(f"{key}: internal link resolves: {m}", target.resolve().exists())
 
+for key, rel in PAGES.items():
+    _m = re.search(r'<meta name="description" content="([^"]+)"', (ROOT / rel).read_text())
+    check(f"{key}: meta description <= 165 chars", _m is not None and len(_m.group(1)) <= 165, str(len(_m.group(1)) if _m else "missing"))
+
 flu = (ROOT / PAGES["flu"]).read_text()
 cyber = (ROOT / PAGES["cyber"]).read_text()
 camog = (ROOT / PAGES["camog"]).read_text()
+nursepod = (ROOT / PAGES["nursepod"]).read_text()
 
 # ---------- flu specifics ----------
 check("flu: broken /content/ link gone", "/content/2026-10-12-ciqventory-stock-template.md" not in flu)
@@ -99,7 +105,7 @@ for slug in CARD_ORDER:
 # which also appear in the JSON-LD array at the top of the file)
 comment_positions = [blog.index(f"<!-- New post - {slug} -->") for slug in CARD_ORDER]
 check("blog.html: card order flu->cyber->camog", comment_positions == sorted(comment_positions), str(comment_positions))
-check("blog.html: three 19 Dec 26 cards", blog.count("19 Dec 26") >= 3)
+check("blog.html: four 19 Dec 26 cards", blog.count("19 Dec 26") >= 4)
 
 # ---------- sitemap ----------
 import xml.etree.ElementTree as ET
@@ -114,8 +120,23 @@ for name in ("llms.txt", "llms-full.txt"):
     txt = (ROOT / name).read_text()
     check(f"{name}: cyber entry", "cyber-security-gp-clinics" in txt)
     check(f"{name}: camog entry", "camog-clinical-photo-documentation-faq" in txt)
-    idx_cyber, idx_camog, idx_flu, idx_pip = (txt.index("cyber-security-gp-clinics"), txt.index("camog-clinical-photo-documentation-faq"), txt.index("flu-vaccine-stock-management"), txt.index("PipQBoard vs Cubiko"))
-    check(f"{name}: Blog order cyber->camog->flu->older", idx_cyber < idx_camog < idx_flu < idx_pip)
+    idx_cyber, idx_camog, idx_nur, idx_flu, idx_pip = (txt.index("cyber-security-gp-clinics"), txt.index("camog-clinical-photo-documentation-faq"), txt.index("nursepod-shared-task-management"), txt.index("flu-vaccine-stock-management"), txt.index("PipQBoard vs Cubiko"))
+    check(f"{name}: Blog order cyber->camog->nursepod->flu->older", idx_cyber < idx_camog < idx_nur < idx_flu < idx_pip)
+
+# ---------- nursepod specifics ----------
+ld_nur = {}
+for b in re.findall(r'<script type="application/ld\+json">\s*(\{.*?\})\s*</script>', nursepod, re.S):
+    d = json.loads(b)
+    ld_nur[d["@type"]] = d
+faq_nur = ld_nur["FAQPage"]
+check("nursepod: 5 FAQs in schema", len(faq_nur["mainEntity"]) == 5, f"got {len(faq_nur['mainEntity'])}")
+check("nursepod: verified features present", all(k in nursepod for k in ("shared team calendar", "policy register", "CPD", "Narsy")))
+body_nur = nursepod.split('<div class="article-body">')[1].split('</div><!-- /.article-body -->')[0]
+check("nursepod: unverified integrations absent in body", "cIQventory" not in body_nur and "Docsert" not in body_nur)
+check("nursepod: no wrong edition month", "July 2026" not in body_nur)
+check("nursepod: pricing matches product page", "$39 per month per organisation" in nursepod and "300 tasks" in nursepod)
+check("nursepod: no-waitlist claim", "no waitlist form" in nursepod)
+check("nursepod: app URL present", "nursepod3.jsaenz.au" in nursepod)
 
 # ---------- ADM checklist PDF ----------
 check("pdf: file exists", (ROOT / PDF).exists())
