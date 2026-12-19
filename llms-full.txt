@@ -103,6 +103,8 @@ Outcome-led step-by-step roadmaps (free entry on every path):
 
 ## Blog
 
+- [Cyber Security for GP Clinics](https://cliniciq.com.au/blog/cyber-security-gp-clinics.html): Health topped Australia's 2026 breach statistics again (149 notifications in six months, 22.3%). What the data says, what GP accreditation requires (C4/F8), and the five cyber controls that matter.
+- [Clinical Photo Documentation Software: FAQ & Comparison](https://cliniciq.com.au/blog/camog-clinical-photo-documentation-faq.html): Consent-first capture, local encrypted storage, side-by-side comparison and one-click PDF case reports — what clinical photo documentation software is, and the Camog FAQ Australian GP clinics ask.
 - [Flu Vaccine Stock Management for Australian GP Practices](https://cliniciq.com.au/blog/flu-vaccine-stock-management-gp-australia.html): Flu vaccine stock management for Australian GP practices: order to a planned cover level, catch short-dated batches early, and keep batch-level records audit-ready — the five fridge jobs applied to the January–April ordering window.
 - [PipQBoard vs Cubiko: Practice KPI Tracking Compared](https://cliniciq.com.au/blog/pipqboard-cubiko-comparison.html): Cubiko vs PipQBoard for Australian GP practices: what each tool actually is, what each costs where that is published, and how to choose ahead of the 15 January PIP QI deadline.
 - [Automated Decision-Making Transparency: What Your GP Clinic Needs Before 10 December 2026](https://cliniciq.com.au/blog/privacy-act-adm-transparency.html): From 10 December 2026, APP 1.7–1.9 requires GP practices to disclose automated decision-making in their privacy policies. What to disclose and how to comply.

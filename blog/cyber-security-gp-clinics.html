@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Cookie consent & Google Analytics (opt-out) -->
+    <script src="../cookie-consent.js?v=1"></script>
+    <title>Cyber Security for GP Clinics: What the 2026 Breach Data Says</title>
+    <meta name="description" content="Health topped Australia's 2026 breach data again: 149 notifications in six months. What it means for GP clinics and the five controls that matter.">
+
+    <!-- Self-hosted Ubuntu Fonts - Preload all weights to prevent FOUT -->
+    <link rel="preload" href="../fonts/Ubuntu-Light.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/Ubuntu-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/Ubuntu-Medium.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/Ubuntu-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="../fonts/fonts.css?v=1">
+
+    <!-- Canonical Tag -->
+    <link rel="canonical" href="https://cliniciq.com.au/blog/cyber-security-gp-clinics.html">
+
+    <!-- Preload Critical CSS -->
+    <link rel="preload" href="../styles.css?v=4.0" as="style">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styles.css?v=4.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../photos/hero/top.png">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Cyber Security for GP Clinics: What the 2026 Breach Data Says — and the Five Controls That Matter">
+    <meta property="og:description" content="Health topped Australia's 2026 breach data again: 149 notifications in six months. What it means for GP clinics and the five controls that matter.">
+    <meta property="og:image" content="https://cliniciq.com.au/assets/photos/blog/Building%20Reliable.webp">
+    <meta property="og:url" content="https://cliniciq.com.au/blog/cyber-security-gp-clinics.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="ClinicIQ Solutions">
+    <meta property="og:locale" content="en_AU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cyber Security for GP Clinics: What the 2026 Breach Data Says — and the Five Controls That Matter">
+    <meta name="twitter:description" content="Health topped Australia's 2026 breach data again: 149 notifications in six months. What it means for GP clinics and the five controls that matter.">
+    <meta name="twitter:image" content="https://cliniciq.com.au/assets/photos/blog/Building%20Reliable.webp">
+
+        <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ClinicIQ Solutions",
+  "url": "https://cliniciq.com.au/",
+  "logo": "https://cliniciq.com.au/photos/cliniciq-logo.webp"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cliniciq.com.au/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://cliniciq.com.au/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cyber Security for GP Clinics: What the 2026 Breach Data Says — and the Five Controls That Matter",
+      "item": "https://cliniciq.com.au/blog/cyber-security-gp-clinics.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Cyber Security for GP Clinics: What the 2026 Breach Data Says — and the Five Controls That Matter",
+  "url": "https://cliniciq.com.au/blog/cyber-security-gp-clinics.html",
+  "description": "Health topped Australia's 2026 breach data again: 149 notifications in six months. What it means for GP clinics and the five controls that matter.",
+  "image": "https://cliniciq.com.au/assets/photos/blog/Building%20Reliable.webp",
+  "author": {
+    "@type": "Person",
+    "name": "John Saenz",
+    "jobTitle": "Registered Nurse & Founder",
+    "url": "https://cliniciq.com.au/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ClinicIQ Solutions",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://cliniciq.com.au/photos/cliniciq-logo.webp"
+    }
+  },
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cliniciq.com.au/blog/cyber-security-gp-clinics.html"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are GP clinics really targets for cyber attacks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Health service providers were the top-reporting sector again in the OAIC's January–June 2026 statistics (149 notifications, 22.3% of all reports), and reported incidents include general practices, not only hospitals and health funds. Patient records are valuable precisely because they cannot be cancelled and reissued like a payment card."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GP accreditation require cyber security?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, directly. Information security is an explicit criterion of the RACGP Standards (C4 in the 5th edition; strengthened as F8 in the 6th edition — security policy, access controls, tested backups, tested incident response). Surveyors assess the practice's own evidence, so a dated restore test and rehearsal record matter more than a policy nobody has opened since induction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the 30-day rule for data breaches in Australia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the Notifiable Data Breaches scheme, an organisation must assess a suspected eligible data breach within 30 days. Where serious harm to affected people is likely, you notify the OAIC and the individuals. The assessment and its conclusion should be documented either way."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where should a small GP practice start with cyber security?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With the five controls: tested backups, multi-factor authentication, a patching rhythm, a named incident response plan, and staff phishing awareness. All five can be started in a week with no new spend; each one produces evidence a surveyor recognises."
+      }
+    }
+  ]
+}
+    </script>
+
+    <style>
+        .skip-link { position: absolute; top: -40px; left: 0; background: #2C4A3C; color: white; padding: 8px; text-decoration: none; z-index: 100; }
+        .skip-link:focus { top: 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" class="logo-link" aria-label="ClinicIQ Solutions">
+                    <img src="../photos/cliniciq-logo.webp"
+                         alt="ClinicIQ Solutions"
+                         class="logo-image"
+                         width="1600"
+                         height="900"
+                         loading="eager">
+                </a>
+            </div>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link" role="button" aria-haspopup="true">Services</a>
+                    <div class="dropdown-menu mega-dropdown">
+                        <div class="dropdown-grid">
+                            <a href="../automations.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Automations</strong>
+                                    <small>Workflow automation</small>
+                                </div>
+                            </a>
+                            <a href="../calculators.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="8" y1="14" x2="8" y2="14"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Calculators</strong>
+                                    <small>Business tools</small>
+                                </div>
+                            </a>
+                            <a href="../downloads.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Downloads</strong>
+                                    <small>Free resources</small>
+                                </div>
+                            </a>
+                            <a href="../websites.html" class="dropdown-card">
+                                <div class="dropdown-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                                </div>
+                                <div class="dropdown-content">
+                                    <strong>Websites</strong>
+                                    <small>Web design</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="../about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <a href="../contact.html#contact" class="btn btn-primary nav-cta">Get Started</a>
+        </div>
+    </nav>
+
+        <main id="main-content">
+
+    <!-- Article Header -->
+    <header class="article-header">
+        <div class="container">
+            <div class="article-meta">
+                <span class="article-date">19 December 2026</span>
+                <span class="article-category">Accreditation &amp; Standards</span>
+            </div>
+            <h1 class="article-title">Cyber Security for GP Clinics: What the 2026 Breach Data Says — and the Five Controls That Matter</h1>
+
+            <!-- Author Byline -->
+            <div class="author-byline" style="display: flex; align-items: center; gap: 1rem; margin: 1.5rem 0; padding: 1rem; background: var(--background-light); border-radius: var(--radius-md);">
+                <div class="author-avatar">
+                    <img src="../photos/cliniciq-logo.webp" alt="John Saenz" width="50" height="50" style="border-radius: 50%; object-fit: cover;">
+                </div>
+                <div class="author-info">
+                    <p style="margin: 0; font-weight: 600;">
+                        By <a href="../about.html" style="color: var(--primary-blue);">John Saenz</a>
+                    </p>
+                    <p style="margin: 0; font-size: 0.875rem; color: var(--text-muted);">Registered Nurse &amp; Founder, ClinicIQ Solutions</p>
+                </div>
+            </div>
+            <p class="article-excerpt">Health service providers filed 149 breach notifications in the six months to June 2026 — 22.3% of all reports, more than any other sector. What the data says, what the Standards require, and the five controls that satisfy both.</p>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <article class="article-content">
+        <div class="container">
+            <div class="article-body">
+
+                <p class="lead">GP clinics hold some of the most sensitive records in the country, and health service providers have again topped Australia's data breach statistics: <strong>149 notifications in the six months to 30 June 2026 — 22.3% of all reports to the OAIC, more than any other sector</strong>. Accreditation now tests this directly: information security is an explicit criterion of the RACGP Standards (C4 in the 5th edition, strengthened as F8 in the 6th), and since 10 December 2026 APP 1.7–1.9 also require your privacy policy to disclose automated decision-making. The good news: the controls that satisfy a surveyor are the same five that stop most incidents — tested backups, multi-factor authentication, a patching rhythm, a rehearsed incident response plan, and staff phishing awareness. <a href="../booking.html">Book a readiness assessment</a> if you want the evidence worked into your accreditation loop.</p>
+
+                <h2>What the 2026 data actually says</h2>
+
+                <p>The OAIC's Notifiable Data Breaches report for January–June 2026 received 667 notifications. Health service providers filed 149 of them — the highest of any sector, again. Two details matter more than the headline:</p>
+
+                <ul>
+                    <li><strong>Malicious attacks (72) barely edge out human error (62).</strong> For every two health breaches caused by attackers, almost two were caused by people sending things to the wrong place, misconfiguring systems, or clicking something. Your biggest exposure is a spreadsheet, a wrong-address email, or a well-crafted phishing page — not a hooded figure in a server room.</li>
+                    <li><strong>Large-scale breaches are growing faster than small ones.</strong> Breaches affecting more than a million people rose from 4 to 11 in a single period. Attackers go where the data is concentrated — and patient records are among the most valuable data there is, because a Medicare number cannot be cancelled like a credit card.</li>
+                </ul>
+
+                <p>Health has been the top-reporting sector in essentially every reporting period since the scheme began in 2018. This is not a spike; it is the operating environment.</p>
+
+                <h2>It is not only hospitals and health funds</h2>
+
+                <p>When people picture a health data breach, they picture Medibank. The reality is smaller clinics get hit too: in February 2025 it was reported that the Anubis ransomware group claimed to have infiltrated a Victorian medical centre and published what it alleged was patient data and even CCTV footage. The centre's own response was not confirmed in the reporting, and the allegations remain exactly that — but the pattern is the point: a group practice's file server holds decades of patient records, and attackers know it.</p>
+
+                <h2>Accreditation already tests this — and 2026 tightened it</h2>
+
+                <p>The RACGP Standards have carried an information security criterion for years (C4 in the 5th edition). The 6th edition — published 26 August 2026, with surveys still running against the 5th until ACSQHC announces transition — strengthens it (F8): a security policy, access controls, tested backups, and an incident response process that is actually tested, not just written. Note the word <em>tested</em>. A backup nobody has restored is a hope, not a control.</p>
+
+                <p>On top of that, two privacy obligations now bite:</p>
+
+                <ul>
+                    <li><strong>Notifiable Data Breaches scheme:</strong> if an eligible breach happens, you must assess it within 30 days and notify the OAIC and affected individuals where serious harm is likely.</li>
+                    <li><strong>APP 1.7–1.9 (from 10 December 2026):</strong> your privacy policy must disclose where software makes or informs decisions significantly affecting patients. Our <a href="privacy-act-adm-transparency.html">ADM transparency guide</a> and the free <a href="../downloads/checklists/Free_ADM_Privacy_Checklist.pdf" target="_blank" rel="noopener">ADM Privacy Policy Checklist (PDF)</a> cover that side.</li>
+                </ul>
+
+                <h2>The five controls that matter (and what a surveyor asks for)</h2>
+
+                <p><strong>1. Backups that are tested.</strong> Follow the 3-2-1 pattern — three copies, two media types, one off-site or offline. Then prove it: schedule a restore test and write down the date and result. Evidence for C4/F8: backup policy + restore test log.</p>
+
+                <p><strong>2. Multi-factor authentication everywhere.</strong> Email, the clinical system's admin accounts, any remote access. MFA stops the single most common account-takeover path. Evidence: MFA enabled on named systems in your security policy.</p>
+
+                <p><strong>3. A patching rhythm.</strong> A weekly window that covers operating systems, the clinical system, and the things nobody thinks about — routers, imaging software, the printer firmware. Evidence: a dated patch log.</p>
+
+                <p><strong>4. An incident response plan with names in it.</strong> Who pulls the network cable, who calls your IT support, who assesses the 30-day notification clock, who talks to patients. Rehearse it once a year (a 20-minute tabletop counts). Evidence: the plan + the rehearsal date.</p>
+
+                <p><strong>5. Staff phishing awareness.</strong> Given human error caused 62 of health's 149 breaches, training the team is not optional. A short monthly drill and a "check the sender" habit beat any poster. Evidence: training dates in the staff record.</p>
+
+                <p>None of these need new software spend to start; they need a named owner and a calendar entry — the same structure as every other accreditation evidence loop. The free <a href="../downloads.html">accreditation checklist</a> includes the information security rows to work through.</p>
+
+                <h2>Where ClinicIQ fits</h2>
+
+                <p>We are a software company, so it is worth saying what we do and do not claim. Our tools are non-PHI by design — stock, tasks, KPIs and photos of procedures stay patient-side or local-first, which shrinks the data surface a clinic must defend. Camog stores clinical photos encrypted on your device rather than on our servers. And our <a href="../security.html">own security posture</a> is published for scrutiny; we describe alignment with the ACSC Essential Eight rather than claiming certification, because no organisational certification scheme exists.</p>
+
+                <p>If you want the IT and security evidence properly worked into the accreditation loop — policies, backup logs, the rehearsal record — that is exactly what a <a href="../booking.html">readiness assessment</a> walks through. It is delivered remotely, mapped to your actual workflows, and what it produces is yours to keep.</p>
+
+                <h2>Frequently asked questions</h2>
+
+                <h3>Are GP clinics really targets for cyber attacks?</h3>
+                <p>Yes. Health service providers were the top-reporting sector again in the OAIC's January–June 2026 statistics (149 notifications, 22.3% of all reports), and reported incidents include general practices, not only hospitals and health funds. Patient records are valuable precisely because they cannot be cancelled and reissued like a payment card.</p>
+
+                <h3>Does GP accreditation require cyber security?</h3>
+                <p>Yes, directly. Information security is an explicit criterion of the RACGP Standards (C4 in the 5th edition; strengthened as F8 in the 6th edition — security policy, access controls, tested backups, tested incident response). Surveyors assess the practice's own evidence, so a dated restore test and rehearsal record matter more than a policy nobody has opened since induction.</p>
+
+                <h3>What is the 30-day rule for data breaches in Australia?</h3>
+                <p>Under the Notifiable Data Breaches scheme, an organisation must assess a suspected eligible data breach within 30 days. Where serious harm to affected people is likely, you notify the OAIC and the individuals. The assessment and its conclusion should be documented either way.</p>
+
+                <h3>Where should a small GP practice start with cyber security?</h3>
+                <p>With the five controls: tested backups, MFA, a patching rhythm, a named incident response plan, and staff phishing awareness. All five can be started in a week with no new spend; each one produces evidence a surveyor recognises. The accreditation checklist we publish (<a href="../downloads.html">free download</a>) includes the information security rows.</p>
+
+                <p style="font-size:0.85rem;color:var(--text-muted);margin-top:2rem;"><em>This article is general information about the cyber-security and privacy environment for Australian GP clinics, not legal, IT-security or accreditation advice. No security or compliance outcome is guaranteed. Statistics are as published in the OAIC Notifiable Data Breaches report for January–June 2026; confirm current figures and requirements with the OAIC, the ACSC and your own advisers before acting.</em></p>
+
+                </div><!-- /.article-body -->
+
+                <div class="article-tags">
+                    <p style="font-weight:600;">Tags: <span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">cyber security</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">data breach</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">ransomware</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">accreditation</span><span class="tag" style="display:inline-block;margin:0.25rem;padding:0.25rem 0.75rem;background:#F5F1E6;border-radius:999px;font-size:0.8rem;">Privacy Act</span></p>
+                </div>
+                <p class="post-sources" style="margin-top: var(--space-lg); font-size: 0.9rem; color: var(--text-muted);">Sources: OAIC, 'Large-scale data breaches on the rise, latest OAIC statistics reveal' (Notifiable Data Breaches report, January–June 2026: 667 notifications; health service providers 149 / 22.3%; 72 malicious or criminal attacks, 62 human error; 1M+ breaches rose from 4 to 11), oaic.gov.au, verified 19 December 2026; OAIC, Notifiable Data Breaches scheme (30-day assessment and notification obligations), oaic.gov.au; IT Grove / CyberDaily report on the reported Anubis ransomware claim against a Victorian medical centre (February 2025, allegations unconfirmed); RACGP Standards for general practices, 5th edition criterion C4 and 6th edition criterion F8, per the ClinicIQ Accreditation Checklist criteria table; ACSC, Essential Eight Maturity Model, cyber.gov.au. Researched and written by ClinicIQ Solutions &mdash; see our <a href="../sources-methodology.html">Sources &amp; Methodology</a>.</p>
+        </div>
+    </article>
+</main>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <h2>Related Articles</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">6 Dec 26</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="privacy-act-adm-transparency.html">Automated Decision-Making Transparency: What Your GP Clinic Needs Before 10 December 2026</a>
+                        </h3>
+                        <p class="blog-excerpt">From 10 December 2026, APP 1.7–1.9 requires privacy policies to disclose automated decision-making. What GP practices must disclose, and the steps to be ready in an afternoon.</p>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">26 Nov 26</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="6th-edition-readiness.html">6th Edition Readiness: What's Confirmed, What Isn't</a>
+                        </h3>
+                        <p class="blog-excerpt">The 6th edition was released in August 2026 — but surveys still run on the 5th. What the primary sources confirm, what is still assumption, and how to prepare without guessing at a date.</p>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">19 Dec 26</span>
+                        </div>
+                        <h3 class="blog-title">
+                            <a href="camog-clinical-photo-documentation-faq.html">Clinical Photo Documentation Software: FAQ & Comparison for Australian GP Clinics</a>
+                        </h3>
+                        <p class="blog-excerpt">Consent-first capture, local encrypted storage, side-by-side comparison and one-click PDF case reports — the Camog FAQ for Australian GP clinics.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="site-footer"></div>
+    <noscript>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-bottom">
+                    <p>&copy; 2026 ClinicIQ Solutions (ABN 55 882 511 758). All rights reserved. Android is a trademark of Google LLC.</p>
+                    <div class="footer-legal">
+                        <a href="/privacy-policy.html">Privacy Policy</a>
+                        <a href="/terms-of-service.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </noscript>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 4L3 11L4.5 12.5L10 7L15.5 12.5L17 11L10 4Z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Chat Bot -->
+    <div class="chat-widget" id="chat-widget">
+        <div class="chat-toggle" id="chat-toggle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M20 2H4C2.9 2 2 2.9 2 4V16C2 17.1 2.9 18 4 18H8L12 22L16 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="currentColor"/>
+                <circle cx="8" cy="10" r="1.5" fill="#F5F1E6"/>
+                <circle cx="12" cy="10" r="1.5" fill="#F5F1E6"/>
+                <circle cx="16" cy="10" r="1.5" fill="#F5F1E6"/>
+            </svg>
+        </div>
+
+        <div class="chat-container" id="chat-container">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <h4>ClinicIQ Assistant</h4>
+                    <span class="chat-status">Online</span>
+                </div>
+                <div class="chat-header-actions">
+                    <button class="chat-end-conversation" id="chat-end-conversation" title="End Conversation" style="display: none;">
+                        End
+                    </button>
+                    <button class="chat-close" id="chat-close" title="Minimize chat">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                            <path d="M3 9H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- User Identification Form (shown when no user identification exists) -->
+                <div class="chat-identification-form" id="chat-identification-form" style="display: none;">
+                    <div class="identification-form-content">
+                        <h4>Let's Get Started</h4>
+                            <p style="font-size: 0.72rem; opacity: 0.75; margin: 0 0 0.75rem;">Please don&rsquo;t enter patient-identifiable details &mdash; describe your workflows generally.</p>
+
+                        <form id="chat-identification-form-element" class="identification-form" novalidate>
+                            <div class="form-group">
+                                <input type="text" id="chat-user-name" name="name" class="form-input" required
+                                       aria-required="true" placeholder=" " autocomplete="name">
+                                <label for="chat-user-name" class="form-label">Your Name *</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="chat-user-email" name="email" class="form-input" required
+                                       aria-required="true" placeholder=" " autocomplete="email">
+                                <label for="chat-user-email" class="form-label">Email Address *</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="tel" id="chat-user-phone" name="phone" class="form-input"
+                                       placeholder=" " autocomplete="tel">
+                                <label for="chat-user-phone" class="form-label">Phone Number (optional)</label>
+                            </div>
+
+                            <button type="submit" id="chat-start-button" class="start-chat-button">
+                                <span class="button-text">Start Chat</span>
+                                <span class="button-loading" style="display: none;">Starting Chat...</span>
+                            </button>
+
+                            <div class="chat-form-error" id="chat-form-error" role="alert" aria-live="polite" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Welcome Message (shown when user identification exists) -->
+                <div class="chat-message bot-message" id="welcome-message" style="display: none;">
+                    <div class="message-content">
+                        <p>Welcome to ClinicIQ Solutions! 👋</p>
+                        <p>Happy to help with our tools for your practice — NursEpod, Docsert AI, the calculators — or booking a consultation. What would you like to know?</p>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+
+                <!-- Conversation Ended Message (shown when conversation ends) -->
+                <div class="chat-message bot-message" id="conversation-ended-message" style="display: none;">
+                    <div class="message-content">
+                        <p>Thank you for chatting with us! 🎉</p>
+                        <p>Your conversation has been ended. If you need further assistance, feel free to start a new conversation.</p>
+                        <button class="btn btn-primary start-new-chat-btn" id="start-new-chat-btn" style="margin-top: 1rem;">
+                            Start New Conversation
+                        </button>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+            </div>
+
+            <div class="chat-input-container" style="display: none;">
+                <form class="chat-form" id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Type your message..." autocomplete="off" aria-label="Chat message">
+                    <button type="submit" class="chat-send" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Social Media Sidebar -->
+    <aside class="social-sidebar" aria-label="Social media links">
+        <a href="https://www.facebook.com/cliniciq.au" class="social-button facebook" aria-label="Follow us on Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+        </a>
+        <a href="https://www.instagram.com/accutechnurse/" class="social-button instagram" aria-label="Follow us on Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+        </a>
+        <a href="https://wa.me/61452540385" class="social-button whatsapp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 002.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/john-saenz-39113751" class="social-button linkedin" aria-label="Follow us on LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+        </a>
+    </aside>
+
+    <script type="module" src="../script.js?v=2.6"></script>
+</body>
+</html>

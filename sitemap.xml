@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://cliniciq.com.au/blog.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -194,6 +194,18 @@
   </url>
   <url>
     <loc>https://cliniciq.com.au/blog/flu-vaccine-stock-management-gp-australia.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cliniciq.com.au/blog/cyber-security-gp-clinics.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cliniciq.com.au/blog/camog-clinical-photo-documentation-faq.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
