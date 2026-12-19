@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://cliniciq.com.au/downloads.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -189,6 +189,12 @@
   <url>
     <loc>https://cliniciq.com.au/blog/privacy-act-adm-transparency.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cliniciq.com.au/blog/flu-vaccine-stock-management-gp-australia.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
